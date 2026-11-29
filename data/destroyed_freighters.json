@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140240294,
+    "killmail_hash": "686759915c0993df5ac2fe3652f74055867b302c",
+    "kill_time": "2026-11-29T12:04:06Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30002813,
+    "solar_system_name": "Tama",
+    "region_name": "The Citadel",
+    "victim": {
+      "character_id": 94869612,
+      "character_name": "Zod Marvell",
+      "corporation_id": 1000168,
+      "corporation_name": "Federal Navy Academy",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140240294/",
+    "total_value": 6705771229.09,
+    "final_attacker": {
+      "character_name": "I7eveNl",
+      "corporation_name": "Douchingtons",
+      "alliance_name": "Nourv Gate Security Commission",
+      "ship_type_name": "Brutix"
+    }
+  },
+  {
+    "killmail_id": 140239732,
+    "killmail_hash": "55d92a4c5e4baea65e33e013fc1ceb6f97de559f",
+    "kill_time": "2026-11-29T11:23:37Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30002719,
+    "solar_system_name": "Miroitem",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 2121688619,
+      "character_name": "Scooter P",
+      "corporation_id": 98840171,
+      "corporation_name": "WARPHEAD",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140239732/",
+    "total_value": 1640681032.96,
+    "final_attacker": {
+      "character_name": "Mrs Always Right",
+      "corporation_name": "x13",
+      "alliance_name": "Train Wreck.",
+      "ship_type_name": "Tengu"
+    }
+  },
+  {
+    "killmail_id": 140236317,
+    "killmail_hash": "33ad12b6bbcd4df41c9222e72aa58ba21b9df911",
+    "kill_time": "2026-11-29T06:28:35Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30001981,
+    "solar_system_name": "CL6-ZG",
+    "region_name": "Pure Blind",
+    "victim": {
+      "character_id": 90547537,
+      "character_name": "Darius Caliente",
+      "corporation_id": 98423954,
+      "corporation_name": "Worthless Carebears",
+      "alliance_id": 1900696668,
+      "alliance_name": "The Initiative."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140236317/",
+    "total_value": 3498434652.44,
+    "final_attacker": {
+      "character_name": "Shaoilll",
+      "corporation_name": "Fuxi Legion",
+      "alliance_name": "Fraternity.",
+      "ship_type_name": "Moros"
+    }
+  },
+  {
     "killmail_id": 140230387,
     "killmail_hash": "a78313ea6d329c22447eae859cee62bec0109239",
     "kill_time": "2026-11-28T23:34:13Z",
@@ -1167,84 +1245,6 @@
       "corporation_name": "Temple of Tuvan Orth",
       "alliance_name": "Guardians of Tranquility",
       "ship_type_name": "Abaddon"
-    }
-  },
-  {
-    "killmail_id": 140091755,
-    "killmail_hash": "1ae6b1d5460e7adcb1d66e213703c7e56ba147a3",
-    "kill_time": "2026-11-22T08:27:01Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2117466935,
-      "character_name": "Clem Vandango",
-      "corporation_id": 98686879,
-      "corporation_name": "After Ice Incorporated",
-      "alliance_id": 99011699,
-      "alliance_name": "We Forsakened Few"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140091755/",
-    "total_value": 4140041653.11,
-    "final_attacker": {
-      "character_name": "Mining Mercenary 18",
-      "corporation_name": "TOONII's Asset Management",
-      "alliance_name": "Synergy of Steel",
-      "ship_type_name": "Catalyst"
-    }
-  },
-  {
-    "killmail_id": 140091484,
-    "killmail_hash": "d1ce33f0985456b9ae86a1f4cb8266e4753e750a",
-    "kill_time": "2026-11-22T08:03:52Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30002681,
-    "solar_system_name": "Deltole",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2117882343,
-      "character_name": "Aster Lewago",
-      "corporation_id": 98686879,
-      "corporation_name": "After Ice Incorporated",
-      "alliance_id": 99011699,
-      "alliance_name": "We Forsakened Few"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140091484/",
-    "total_value": 4674500197.31,
-    "final_attacker": {
-      "character_name": "Amarr Citizen 2124316778",
-      "corporation_name": "New Eden Corporation 98831880",
-      "alliance_name": "Something Really Pretentious",
-      "ship_type_name": "Purifier"
-    }
-  },
-  {
-    "killmail_id": 140085968,
-    "killmail_hash": "54456faddcaf9e07593015348eec9c8cfe475d96",
-    "kill_time": "2026-11-22T01:38:40Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 2116680041,
-      "character_name": "Bob3 Tokila",
-      "corporation_id": 98655714,
-      "corporation_name": "HyaSundra Corp",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140085968/",
-    "total_value": 3209661881.26,
-    "final_attacker": {
-      "character_name": "Nasbashov Ibruin",
-      "corporation_name": "Jian Sheng",
-      "alliance_name": null,
-      "ship_type_name": "Vargur"
     }
   }
 ]
