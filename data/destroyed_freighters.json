@@ -1,5 +1,161 @@
 [
   {
+    "killmail_id": 140317676,
+    "killmail_hash": "2a3dc926f966a8ed8c87cfda1448d14384eb2416",
+    "kill_time": "2026-12-03T14:19:11Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30003920,
+    "solar_system_name": "Baratar",
+    "region_name": "Khanid",
+    "victim": {
+      "character_id": 2124752065,
+      "character_name": "Load Vaul",
+      "corporation_id": 98845662,
+      "corporation_name": "MIAWX LOGISTICS DIV",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140317676/",
+    "total_value": 6966071431.6,
+    "final_attacker": {
+      "character_name": "munsking002",
+      "corporation_name": "Dead and Delirious",
+      "alliance_name": "BBQ BOIS",
+      "ship_type_name": "Proteus"
+    }
+  },
+  {
+    "killmail_id": 140315016,
+    "killmail_hash": "3513a44074472d88b54c4622daee032eeb53db41",
+    "kill_time": "2026-12-03T10:40:37Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30005196,
+    "solar_system_name": "Ahbazon",
+    "region_name": "Genesis",
+    "victim": {
+      "character_id": 2116795272,
+      "character_name": "Quinta Senssial",
+      "corporation_id": 98836384,
+      "corporation_name": "The Hollow Palm Protocol",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140315016/",
+    "total_value": 1502227387.62,
+    "final_attacker": {
+      "character_name": "Lazarus Aurorus",
+      "corporation_name": "Cruisers Crew",
+      "alliance_name": "Dread and Buried",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140314617,
+    "killmail_hash": "73b9fa2d01dd9ad2d295dd8066a9095cefb24ecf",
+    "kill_time": "2026-12-03T09:48:15Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30003726,
+    "solar_system_name": "Y-MPWL",
+    "region_name": "Providence",
+    "victim": {
+      "character_id": 1355153977,
+      "character_name": "kakibot",
+      "corporation_id": 98749126,
+      "corporation_name": "Silent Knights.",
+      "alliance_id": 99011416,
+      "alliance_name": "LinkNet"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140314617/",
+    "total_value": 7777227837.66,
+    "final_attacker": {
+      "character_name": "BertsMoM Smasher",
+      "corporation_name": "Anoikis Equilibrium",
+      "alliance_name": "Honorable Third Party",
+      "ship_type_name": "Sin"
+    }
+  },
+  {
+    "killmail_id": 140309965,
+    "killmail_hash": "482609abeaf5fbfbb36acffdb07d4d463ff3bece",
+    "kill_time": "2026-12-03T01:42:54Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30000142,
+    "solar_system_name": "Jita",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 2119941101,
+      "character_name": "Miohanami",
+      "corporation_id": 98813151,
+      "corporation_name": "Industry Manifest",
+      "alliance_id": 99013823,
+      "alliance_name": "Cat Scratch Fevers"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140309965/",
+    "total_value": 2208164781.02,
+    "final_attacker": {
+      "character_name": "Amadeo Giannini",
+      "corporation_name": "Sebiestor Tribe",
+      "alliance_name": null,
+      "ship_type_name": "Kronos"
+    }
+  },
+  {
+    "killmail_id": 140299912,
+    "killmail_hash": "19ea429206248776498bd99f4684a2f955ec4886",
+    "kill_time": "2026-12-02T13:58:56Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2122347098,
+      "character_name": "NaxonCZ",
+      "corporation_id": 98504902,
+      "corporation_name": "Shadow Flight",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140299912/",
+    "total_value": 1371703445.68,
+    "final_attacker": {
+      "character_name": "Diabolai Lionheart",
+      "corporation_name": "Beyond Redemption Corp",
+      "alliance_name": "Beyond Redemption.",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
+    "killmail_id": 140299763,
+    "killmail_hash": "4811d8c3eea5290bb20c142efa62ab6c59354324",
+    "kill_time": "2026-12-02T13:48:54Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30045314,
+    "solar_system_name": "Kinakka",
+    "region_name": "Black Rise",
+    "victim": {
+      "character_id": 2123444462,
+      "character_name": "Felix Lazair Parvi",
+      "corporation_id": 98703471,
+      "corporation_name": "Short Bus Buccaneers",
+      "alliance_id": 933731581,
+      "alliance_name": "Triumvirate."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140299763/",
+    "total_value": 6719565939.86,
+    "final_attacker": {
+      "character_name": "Rakaz",
+      "corporation_name": "Know-Nothings",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
     "killmail_id": 140297600,
     "killmail_hash": "583c8e5eb75d88ab29ef223aec4c057c1dd1dbff",
     "kill_time": "2026-12-02T10:39:12Z",
@@ -1661,110 +1817,6 @@
       "corporation_name": "RobinHood Dynasty",
       "alliance_name": null,
       "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140167453,
-    "killmail_hash": "e01bc979acc94f679006934575e08c476efda2ac",
-    "kill_time": "2026-11-25T22:45:09Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30001363,
-    "solar_system_name": "Sobaseki",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 933407545,
-      "character_name": "zelalot",
-      "corporation_id": 98177708,
-      "corporation_name": "Space Wolves ind.",
-      "alliance_id": 1042504553,
-      "alliance_name": "Solyaris Chtonium"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140167453/",
-    "total_value": 5301222815.54,
-    "final_attacker": {
-      "character_name": "Sasouta Sabezan",
-      "corporation_name": "RobinHood Dynasty",
-      "alliance_name": null,
-      "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140161362,
-    "killmail_hash": "a639fc3d5fc122489121a927b9cea7ff1662bb49",
-    "kill_time": "2026-11-25T17:19:51Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000153,
-    "solar_system_name": "Poinen",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 95265251,
-      "character_name": "Lilianna Syracuse",
-      "corporation_id": 155486677,
-      "corporation_name": "Oredustries",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140161362/",
-    "total_value": 3438479610.23,
-    "final_attacker": {
-      "character_name": "Little Miss Vain",
-      "corporation_name": "Midget Mafia Contract Crew",
-      "alliance_name": "Novus Ordo.",
-      "ship_type_name": "Talos"
-    }
-  },
-  {
-    "killmail_id": 140161265,
-    "killmail_hash": "ea7bef4da3f2b05aeb47b4955f4628b59623ed2f",
-    "kill_time": "2026-11-25T17:11:57Z",
-    "ship_type_id": 20183,
-    "ship_type_name": "Providence",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 2115265579,
-      "character_name": "Kodakk Black",
-      "corporation_id": 1000165,
-      "corporation_name": "Hedion University",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140161265/",
-    "total_value": 1454766169.76,
-    "final_attacker": {
-      "character_name": "MSN-06S Sinanju",
-      "corporation_name": "Kiddy Girl-and",
-      "alliance_name": "COASTAL BROTHERHOOD",
-      "ship_type_name": "Leshak"
-    }
-  },
-  {
-    "killmail_id": 140158730,
-    "killmail_hash": "8414468fe0febc235b5ddc94af8191b4de1e3532",
-    "kill_time": "2026-11-25T14:22:42Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 91443545,
-      "character_name": "Boo X",
-      "corporation_id": 98548045,
-      "corporation_name": "I Corp",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140158730/",
-    "total_value": 1936430603.47,
-    "final_attacker": {
-      "character_name": "Mining Mercenary 16",
-      "corporation_name": "TOONII's Asset Management",
-      "alliance_name": "Synergy of Steel",
-      "ship_type_name": "Catalyst"
     }
   }
 ]
