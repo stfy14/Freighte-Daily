@@ -1,5 +1,109 @@
 [
   {
+    "killmail_id": 140338670,
+    "killmail_hash": "65c65447e576bc578ab515f361524d63d9951ec8",
+    "kill_time": "2026-12-04T17:30:15Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30001398,
+    "solar_system_name": "Aunenen",
+    "region_name": "Lonetrek",
+    "victim": {
+      "character_id": 2124857966,
+      "character_name": "Aruse Caur Patrouette",
+      "corporation_id": 1000169,
+      "corporation_name": "Center for Advanced Studies",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140338670/",
+    "total_value": 1535407969.84,
+    "final_attacker": {
+      "character_name": "Neris Minmataris",
+      "corporation_name": "10 Potatoes",
+      "alliance_name": "Project Potato",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140338567,
+    "killmail_hash": "337bfa0b60824bb5f8c3dec42921d8068e4be2cb",
+    "kill_time": "2026-12-04T17:22:27Z",
+    "ship_type_id": 34328,
+    "ship_type_name": "Bowhead",
+    "solar_system_id": 30005196,
+    "solar_system_name": "Ahbazon",
+    "region_name": "Genesis",
+    "victim": {
+      "character_id": 300158948,
+      "character_name": "Andy Lancer",
+      "corporation_id": 98818601,
+      "corporation_name": "Cult of Magik",
+      "alliance_id": 99014712,
+      "alliance_name": "Congregation of Magiks"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140338567/",
+    "total_value": 2504705141.29,
+    "final_attacker": {
+      "character_name": "EF Alpha",
+      "corporation_name": "Endless-Fury",
+      "alliance_name": "Ahbazon-Prime",
+      "ship_type_name": "Exequror Navy Issue"
+    }
+  },
+  {
+    "killmail_id": 140336844,
+    "killmail_hash": "070225deb564f1030154d5c698e5f24a66a9daf9",
+    "kill_time": "2026-12-04T15:34:39Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30004246,
+    "solar_system_name": "Vehan",
+    "region_name": "Aridia",
+    "victim": {
+      "character_id": 2122971171,
+      "character_name": "Minor-Borg",
+      "corporation_id": 98316453,
+      "corporation_name": "Outfit 418",
+      "alliance_id": 99010265,
+      "alliance_name": "Blue Loot Not Included"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140336844/",
+    "total_value": 5184771588.48,
+    "final_attacker": {
+      "character_name": "Fercent Audeles",
+      "corporation_name": "RadioActivia",
+      "alliance_name": "LowSechnaya Sholupen",
+      "ship_type_name": "Phoenix"
+    }
+  },
+  {
+    "killmail_id": 140336778,
+    "killmail_hash": "1a43c4016c2d863324c9638ed58796742eb965a9",
+    "kill_time": "2026-12-04T15:29:47Z",
+    "ship_type_id": 28850,
+    "ship_type_name": "Ark",
+    "solar_system_id": 30003681,
+    "solar_system_name": "DO6H-Q",
+    "region_name": "Fade",
+    "victim": {
+      "character_id": 91426574,
+      "character_name": "Poker Face Pervy",
+      "corporation_id": 98593174,
+      "corporation_name": "Pyke Syndicate",
+      "alliance_id": 1042504553,
+      "alliance_name": "Solyaris Chtonium"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140336778/",
+    "total_value": 6161185403.35,
+    "final_attacker": {
+      "character_name": "BeeJay Rebel",
+      "corporation_name": "Star Frontiers",
+      "alliance_name": "Brotherhood of Spacers",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
     "killmail_id": 140332706,
     "killmail_hash": "6c5d35a34616edd939b4d6c82796930849e74370",
     "kill_time": "2026-12-04T10:00:11Z",
@@ -1817,110 +1921,6 @@
       "corporation_name": "Undead Corporation",
       "alliance_name": null,
       "ship_type_name": "Nidhoggur"
-    }
-  },
-  {
-    "killmail_id": 140197020,
-    "killmail_hash": "f8b9f5e9e04e842edd21c8f9be01faf31a55c153",
-    "kill_time": "2026-11-27T16:41:47Z",
-    "ship_type_id": 28850,
-    "ship_type_name": "Ark",
-    "solar_system_id": 30004230,
-    "solar_system_name": "Van",
-    "region_name": "Aridia",
-    "victim": {
-      "character_id": 2116133976,
-      "character_name": "Javen Okaski",
-      "corporation_id": 98669523,
-      "corporation_name": "Airwolf incorporated",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140197020/",
-    "total_value": 7800359756,
-    "final_attacker": {
-      "character_name": "Zildis Lava",
-      "corporation_name": "RadioActivia",
-      "alliance_name": "LowSechnaya Sholupen",
-      "ship_type_name": "Nightmare"
-    }
-  },
-  {
-    "killmail_id": 140196252,
-    "killmail_hash": "e8f57e2afd1bd825dd866db154fb451a5e4e2699",
-    "kill_time": "2026-11-27T15:46:42Z",
-    "ship_type_id": 28846,
-    "ship_type_name": "Nomad",
-    "solar_system_id": 30002647,
-    "solar_system_name": "Ignoitton",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2114151974,
-      "character_name": "Justice Shardani",
-      "corporation_id": 98576679,
-      "corporation_name": "1337 PeeVeePee Inc",
-      "alliance_id": 99008165,
-      "alliance_name": "Young Miners Christian Association"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140196252/",
-    "total_value": 7902601410.01,
-    "final_attacker": {
-      "character_name": "Ataryx Insane",
-      "corporation_name": "Undead Corporation",
-      "alliance_name": null,
-      "ship_type_name": "Praxis"
-    }
-  },
-  {
-    "killmail_id": 140196025,
-    "killmail_hash": "caafbba9d63aef86cb809650fb3f64c4d2a4a37c",
-    "kill_time": "2026-11-27T15:30:33Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 563408875,
-      "character_name": "Doom stars",
-      "corporation_id": 98846043,
-      "corporation_name": "ASGARD.UA",
-      "alliance_id": 99013045,
-      "alliance_name": "UA Fleets Holding"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140196025/",
-    "total_value": 1898565529.19,
-    "final_attacker": {
-      "character_name": "Gernhart Reinlunzn",
-      "corporation_name": "Pinky and the Brain.",
-      "alliance_name": null,
-      "ship_type_name": "Panther"
-    }
-  },
-  {
-    "killmail_id": 140192355,
-    "killmail_hash": "7791f711db9d0583ce70fc2e82f293c85868b657",
-    "kill_time": "2026-11-27T11:00:01Z",
-    "ship_type_id": 28846,
-    "ship_type_name": "Nomad",
-    "solar_system_id": 30002645,
-    "solar_system_name": "Carrou",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 90871384,
-      "character_name": "Crynsos Cealion",
-      "corporation_id": 98696236,
-      "corporation_name": "Set Phasers To Malky",
-      "alliance_id": 99013187,
-      "alliance_name": "The Obsidian Front - Reborn"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140192355/",
-    "total_value": 7714869554.09,
-    "final_attacker": {
-      "character_name": "Schantal",
-      "corporation_name": "it would have lived if it were a shield super",
-      "alliance_name": "ur dunked",
-      "ship_type_name": "Nyx"
     }
   }
 ]
