@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140379243,
+    "killmail_hash": "586671c132e835fa4169ccee9d138b8659d38ccc",
+    "kill_time": "2026-12-06T09:25:19Z",
+    "ship_type_id": 34328,
+    "ship_type_name": "Bowhead",
+    "solar_system_id": 30002385,
+    "solar_system_name": "Teonusude",
+    "region_name": "Molden Heath",
+    "victim": {
+      "character_id": 2113845615,
+      "character_name": "Penchant Drovotet",
+      "corporation_id": 98550546,
+      "corporation_name": "NECROM0NGER MINING FLEET",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140379243/",
+    "total_value": 1246144729.44,
+    "final_attacker": {
+      "character_name": "OttaHeffna",
+      "corporation_name": "Warp Nomads",
+      "alliance_name": null,
+      "ship_type_name": "Tholos"
+    }
+  },
+  {
+    "killmail_id": 140375028,
+    "killmail_hash": "dc3b0fc422d3149e647dc535d79b7701991fd50f",
+    "kill_time": "2026-12-06T03:54:23Z",
+    "ship_type_id": 34328,
+    "ship_type_name": "Bowhead",
+    "solar_system_id": 30005195,
+    "solar_system_name": "Vecamia",
+    "region_name": "Genesis",
+    "victim": {
+      "character_id": 97225031,
+      "character_name": "nick johnes Severasse",
+      "corporation_id": 98848309,
+      "corporation_name": "Primary Corp",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140375028/",
+    "total_value": 3291006777.44,
+    "final_attacker": {
+      "character_name": "Rage Zeal",
+      "corporation_name": "Warlord Supply Inc",
+      "alliance_name": "Daughters of Ane",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140371988,
     "killmail_hash": "75d6455a3cc2cb2d4cfda999b53d37ca607e854e",
     "kill_time": "2026-12-06T00:45:16Z",
@@ -1843,84 +1895,6 @@
       "corporation_name": "Solo Man Fleet",
       "alliance_name": "Renminbi Alliance",
       "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140240294,
-    "killmail_hash": "686759915c0993df5ac2fe3652f74055867b302c",
-    "kill_time": "2026-11-29T12:04:06Z",
-    "ship_type_id": 28848,
-    "ship_type_name": "Anshar",
-    "solar_system_id": 30002813,
-    "solar_system_name": "Tama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 94869612,
-      "character_name": "Zod Marvell",
-      "corporation_id": 1000168,
-      "corporation_name": "Federal Navy Academy",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140240294/",
-    "total_value": 6705771229.09,
-    "final_attacker": {
-      "character_name": "I7eveNl",
-      "corporation_name": "Douchingtons",
-      "alliance_name": "Nourv Gate Security Commission",
-      "ship_type_name": "Brutix"
-    }
-  },
-  {
-    "killmail_id": 140239732,
-    "killmail_hash": "55d92a4c5e4baea65e33e013fc1ceb6f97de559f",
-    "kill_time": "2026-11-29T11:23:37Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30002719,
-    "solar_system_name": "Miroitem",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2121688619,
-      "character_name": "Scooter P",
-      "corporation_id": 98840171,
-      "corporation_name": "WARPHEAD",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140239732/",
-    "total_value": 1640681032.96,
-    "final_attacker": {
-      "character_name": "Mrs Always Right",
-      "corporation_name": "x13",
-      "alliance_name": "Train Wreck.",
-      "ship_type_name": "Tengu"
-    }
-  },
-  {
-    "killmail_id": 140236317,
-    "killmail_hash": "33ad12b6bbcd4df41c9222e72aa58ba21b9df911",
-    "kill_time": "2026-11-29T06:28:35Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30001981,
-    "solar_system_name": "CL6-ZG",
-    "region_name": "Pure Blind",
-    "victim": {
-      "character_id": 90547537,
-      "character_name": "Darius Caliente",
-      "corporation_id": 98423954,
-      "corporation_name": "Worthless Carebears",
-      "alliance_id": 1900696668,
-      "alliance_name": "The Initiative."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140236317/",
-    "total_value": 3498434652.44,
-    "final_attacker": {
-      "character_name": "Shaoilll",
-      "corporation_name": "Fuxi Legion",
-      "alliance_name": "Fraternity.",
-      "ship_type_name": "Moros"
     }
   }
 ]
