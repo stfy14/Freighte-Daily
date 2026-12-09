@@ -1,5 +1,187 @@
 [
   {
+    "killmail_id": 140437660,
+    "killmail_hash": "7236195263a9f94171276a37713abe71b632d06e",
+    "kill_time": "2026-12-09T10:31:25Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30002768,
+    "solar_system_name": "Uedama",
+    "region_name": "The Citadel",
+    "victim": {
+      "character_id": 334597091,
+      "character_name": "Rakamy",
+      "corporation_id": 98823452,
+      "corporation_name": "KHANID SPEARHEAD",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140437660/",
+    "total_value": 8071795742.41,
+    "final_attacker": {
+      "character_name": "Fit Inspector",
+      "corporation_name": "Uedama Logistics",
+      "alliance_name": "Ganklift Logistics",
+      "ship_type_name": "Catalyst"
+    }
+  },
+  {
+    "killmail_id": 140437270,
+    "killmail_hash": "6ed3aa4b767b764f9ea07163682524cb184a2e58",
+    "kill_time": "2026-12-09T09:45:09Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30000657,
+    "solar_system_name": "S-E6ES",
+    "region_name": "Scalding Pass",
+    "victim": {
+      "character_id": 2120742751,
+      "character_name": "Ozuris Shimm Ahashion",
+      "corporation_id": 1000165,
+      "corporation_name": "Hedion University",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140437270/",
+    "total_value": 1401105240.01,
+    "final_attacker": {
+      "character_name": "Tony stankr",
+      "corporation_name": "Temple of Tuvan Orth",
+      "alliance_name": "Guardians of Tranquility",
+      "ship_type_name": "Exequror Navy Issue"
+    }
+  },
+  {
+    "killmail_id": 140435931,
+    "killmail_hash": "b3b03827a796601e38ba4e8b0d03706f09633602",
+    "kill_time": "2026-12-09T07:01:32Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30003559,
+    "solar_system_name": "Mamet",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2115075382,
+      "character_name": "Mesery Saken",
+      "corporation_id": 98747243,
+      "corporation_name": "Omega Pilots",
+      "alliance_id": 99014986,
+      "alliance_name": "Kinetic Diplomacy"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140435931/",
+    "total_value": 1364300596.92,
+    "final_attacker": {
+      "character_name": "Migtater",
+      "corporation_name": "Arton Customer Service",
+      "alliance_name": "Domain Research and Mining Inst.",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
+    "killmail_id": 140432047,
+    "killmail_hash": "7a191a5cf067e97591939086de7012976bfddc0e",
+    "kill_time": "2026-12-09T01:35:52Z",
+    "ship_type_id": 28846,
+    "ship_type_name": "Nomad",
+    "solar_system_id": 30002691,
+    "solar_system_name": "Crielere",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 1267252983,
+      "character_name": "AIexandria",
+      "corporation_id": 98555407,
+      "corporation_name": "From One Came Many",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140432047/",
+    "total_value": 12902726981.81,
+    "final_attacker": {
+      "character_name": "Alexander Blessed",
+      "corporation_name": "Did he say Jump",
+      "alliance_name": "Deepwater Hooligans",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
+    "killmail_id": 140427804,
+    "killmail_hash": "d18cc650d3a4f3bc822f29ff2935acbabf41cfc8",
+    "kill_time": "2026-12-08T20:20:33Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003070,
+    "solar_system_name": "Sosala",
+    "region_name": "The Bleak Lands",
+    "victim": {
+      "character_id": 96345473,
+      "character_name": "Thordarn Esergrim",
+      "corporation_id": 98833239,
+      "corporation_name": "Pagan Rock Attackers and Industry",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140427804/",
+    "total_value": 3432604026.92,
+    "final_attacker": {
+      "character_name": "RHlNOX",
+      "corporation_name": "Spaghetti Militia",
+      "alliance_name": "Spaghetti N' Meatballs",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140423026,
+    "killmail_hash": "b442def14f08f7c49fa8c6e2001a0af532fc764d",
+    "kill_time": "2026-12-08T15:21:16Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003068,
+    "solar_system_name": "Kourmonen",
+    "region_name": "The Bleak Lands",
+    "victim": {
+      "character_id": 1194974946,
+      "character_name": "Rytha Main",
+      "corporation_id": 98029968,
+      "corporation_name": "Defensores Fidei",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140423026/",
+    "total_value": 2245688738.27,
+    "final_attacker": {
+      "character_name": "CCTVNB",
+      "corporation_name": "Serenity Moe University",
+      "alliance_name": "Fraternity Auxiliary",
+      "ship_type_name": "Drake"
+    }
+  },
+  {
+    "killmail_id": 140422253,
+    "killmail_hash": "13ac016880e715d0a840fe1477862e0fff4065d4",
+    "kill_time": "2026-12-08T14:38:35Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30000194,
+    "solar_system_name": "Otsela",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 135798908,
+      "character_name": "Eagle Intaki",
+      "corporation_id": 98801218,
+      "corporation_name": "Engaging Eagles",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140422253/",
+    "total_value": 4304831973.01,
+    "final_attacker": {
+      "character_name": "wisey11",
+      "corporation_name": "Scary Ships On D-Scan",
+      "alliance_name": null,
+      "ship_type_name": "Leshak"
+    }
+  },
+  {
     "killmail_id": 140407898,
     "killmail_hash": "76a2aa0f257514886a0faaa876d6d687114d9725",
     "kill_time": "2026-12-07T19:10:16Z",
@@ -1141,214 +1323,6 @@
       "corporation_name": "Know-Nothings",
       "alliance_name": "Snuffed Out",
       "ship_type_name": "Panther"
-    }
-  },
-  {
-    "killmail_id": 140297600,
-    "killmail_hash": "583c8e5eb75d88ab29ef223aec4c057c1dd1dbff",
-    "kill_time": "2026-12-02T10:39:12Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 594290555,
-      "character_name": "Theramenes",
-      "corporation_id": 1588647992,
-      "corporation_name": "Xoth Inc",
-      "alliance_id": 99010240,
-      "alliance_name": "The Curatores Veritatis Auxiliary"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140297600/",
-    "total_value": 7139828891.69,
-    "final_attacker": {
-      "character_name": "Jackie Moonpire",
-      "corporation_name": "Tuda Suda Technology",
-      "alliance_name": "STAKAN UNIVERSE",
-      "ship_type_name": "Purifier"
-    }
-  },
-  {
-    "killmail_id": 140296712,
-    "killmail_hash": "5db75ea005606b50c80dd38ad3365b644424e59c",
-    "kill_time": "2026-12-02T08:56:29Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2124797538,
-      "character_name": "Captured Lightning",
-      "corporation_id": 98784925,
-      "corporation_name": "Ribeiro Cavalry Industry",
-      "alliance_id": 99013541,
-      "alliance_name": "Fraternity Auxiliary"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140296712/",
-    "total_value": 10279595951.97,
-    "final_attacker": {
-      "character_name": "Elin Dasar Dallocort",
-      "corporation_name": "Tuda Suda Technology",
-      "alliance_name": "STAKAN UNIVERSE",
-      "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140296695,
-    "killmail_hash": "3cfab53b5803eee71fedf4c185a61397c1d492aa",
-    "kill_time": "2026-12-02T08:54:11Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000232,
-    "solar_system_name": "MY-T2P",
-    "region_name": "Vale of the Silent",
-    "victim": {
-      "character_id": 2115419960,
-      "character_name": "bingxuan 888888",
-      "corporation_id": 98651785,
-      "corporation_name": "SGCN Heavy Industry",
-      "alliance_id": 99013541,
-      "alliance_name": "Fraternity Auxiliary"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140296695/",
-    "total_value": 7816298685.75,
-    "final_attacker": {
-      "character_name": "Soraus",
-      "corporation_name": "Deadspace Excavations",
-      "alliance_name": "Goonswarm Federation",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140296692,
-    "killmail_hash": "3a49104ac0f623a4cc70abc3b6c958ff2b151b88",
-    "kill_time": "2026-12-02T08:53:58Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000232,
-    "solar_system_name": "MY-T2P",
-    "region_name": "Vale of the Silent",
-    "victim": {
-      "character_id": 2115419947,
-      "character_name": "bingxuan 777777",
-      "corporation_id": 98651785,
-      "corporation_name": "SGCN Heavy Industry",
-      "alliance_id": 99013541,
-      "alliance_name": "Fraternity Auxiliary"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140296692/",
-    "total_value": 7816298685.75,
-    "final_attacker": {
-      "character_name": "Leyni Kall",
-      "corporation_name": "The Northerners",
-      "alliance_name": "Weapons Of Mass Production.",
-      "ship_type_name": "Widow"
-    }
-  },
-  {
-    "killmail_id": 140296338,
-    "killmail_hash": "a232b53af28e437f7c8615f3bb9fe51ec2034390",
-    "kill_time": "2026-12-02T08:25:51Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 731471800,
-      "character_name": "Gerrin Deveroux",
-      "corporation_id": 452761516,
-      "corporation_name": "Smegnet Incorporated",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140296338/",
-    "total_value": 4384153489.3,
-    "final_attacker": {
-      "character_name": "Duncan Do Nuts",
-      "corporation_name": "Tuda Suda Technology",
-      "alliance_name": "STAKAN UNIVERSE",
-      "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140296089,
-    "killmail_hash": "421ca8a6e5393bf3b15f327d5c278d2de2b3a6d6",
-    "kill_time": "2026-12-02T08:08:19Z",
-    "ship_type_id": 28846,
-    "ship_type_name": "Nomad",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 1362390478,
-      "character_name": "Jace San'Lanargaith",
-      "corporation_id": 1362933946,
-      "corporation_name": "Poison Elves",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140296089/",
-    "total_value": 8428347511.01,
-    "final_attacker": {
-      "character_name": "gik Nolen",
-      "corporation_name": "Tuda Suda Technology",
-      "alliance_name": "STAKAN UNIVERSE",
-      "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140295860,
-    "killmail_hash": "066b9406e7d3a8cb4a3785328d1526920cb9cdcb",
-    "kill_time": "2026-12-02T07:34:13Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2116807739,
-      "character_name": "Ewm Hene",
-      "corporation_id": 98639531,
-      "corporation_name": "WMdnCorporation",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140295860/",
-    "total_value": 1837331266.3,
-    "final_attacker": {
-      "character_name": "Amadeo Giannini",
-      "corporation_name": "Sebiestor Tribe",
-      "alliance_name": null,
-      "ship_type_name": "Kronos"
-    }
-  },
-  {
-    "killmail_id": 140292324,
-    "killmail_hash": "f0c5ae72d27ff7bf73812738dde08468b0f33682",
-    "kill_time": "2026-12-02T01:52:07Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30000142,
-    "solar_system_name": "Jita",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2116918206,
-      "character_name": "GAR44",
-      "corporation_id": 98322623,
-      "corporation_name": "Interbellum",
-      "alliance_id": 99003581,
-      "alliance_name": "Fraternity."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140292324/",
-    "total_value": 1521239495.47,
-    "final_attacker": {
-      "character_name": "Maximus Corpus",
-      "corporation_name": "The Vendetta Mercenaries",
-      "alliance_name": "Vendetta Mercenary Group",
-      "ship_type_name": "Proteus"
     }
   }
 ]
