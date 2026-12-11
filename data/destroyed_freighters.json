@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140469236,
+    "killmail_hash": "3ddc690a703f7c3c58a963459a429c2bac126fd7",
+    "kill_time": "2026-12-11T01:48:47Z",
+    "ship_type_id": 34328,
+    "ship_type_name": "Bowhead",
+    "solar_system_id": 30005196,
+    "solar_system_name": "Ahbazon",
+    "region_name": "Genesis",
+    "victim": {
+      "character_id": 754564452,
+      "character_name": "Pyrodrako",
+      "corporation_id": 98646281,
+      "corporation_name": "Virtus Crusade Highsec Chapter",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140469236/",
+    "total_value": 1264841436.25,
+    "final_attacker": {
+      "character_name": "Obsidian Scar",
+      "corporation_name": "Baba Yagas",
+      "alliance_name": "The Initiative.",
+      "ship_type_name": "Oracle"
+    }
+  },
+  {
+    "killmail_id": 140453143,
+    "killmail_hash": "9c8076164302128d74919886301e6dff58ee7321",
+    "kill_time": "2026-12-10T05:03:56Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30002647,
+    "solar_system_name": "Ignoitton",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 2122012874,
+      "character_name": "NGEX5",
+      "corporation_id": 98810705,
+      "corporation_name": "Maxx-C",
+      "alliance_id": 99014305,
+      "alliance_name": "Yu-Gi-Oh Duel"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140453143/",
+    "total_value": 6904675469.9,
+    "final_attacker": {
+      "character_name": "Nathan Dovanna",
+      "corporation_name": "The Terrifying League Of Dog Fort",
+      "alliance_name": "Deepwater Hooligans",
+      "ship_type_name": "Zirnitra"
+    }
+  },
+  {
+    "killmail_id": 140453138,
+    "killmail_hash": "b9b3bc94215b050f8cde378e75c1b6178044cba0",
+    "kill_time": "2026-12-10T05:03:33Z",
+    "ship_type_id": 28850,
+    "ship_type_name": "Ark",
+    "solar_system_id": 30002647,
+    "solar_system_name": "Ignoitton",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 2121270887,
+      "character_name": "SCP9400",
+      "corporation_id": 98810705,
+      "corporation_name": "Maxx-C",
+      "alliance_id": 99014305,
+      "alliance_name": "Yu-Gi-Oh Duel"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140453138/",
+    "total_value": 6448679391.06,
+    "final_attacker": {
+      "character_name": "Nathan Dovanna",
+      "corporation_name": "The Terrifying League Of Dog Fort",
+      "alliance_name": "Deepwater Hooligans",
+      "ship_type_name": "Zirnitra"
+    }
+  },
+  {
     "killmail_id": 140450878,
     "killmail_hash": "29ed4ae3397848ff8ec275d83e6203b811f0fb61",
     "kill_time": "2026-12-10T01:37:44Z",
@@ -1270,136 +1348,6 @@
       "character_name": "BeeJay Rebel",
       "corporation_name": "Star Frontiers",
       "alliance_name": "Brotherhood of Spacers",
-      "ship_type_name": "Widow"
-    }
-  },
-  {
-    "killmail_id": 140332706,
-    "killmail_hash": "6c5d35a34616edd939b4d6c82796930849e74370",
-    "kill_time": "2026-12-04T10:00:11Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 309238459,
-      "character_name": "CTRANNIK1111",
-      "corporation_id": 98572759,
-      "corporation_name": "Ostrov v okeane",
-      "alliance_id": 99014419,
-      "alliance_name": "Seals on the rocks"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140332706/",
-    "total_value": 1460808268.53,
-    "final_attacker": {
-      "character_name": "RevelNavy",
-      "corporation_name": "10 Potatoes",
-      "alliance_name": "Project Potato",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140331190,
-    "killmail_hash": "3bf287dfc8dd1623c8de2df0041ae86f3469b8b5",
-    "kill_time": "2026-12-04T06:51:21Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30000162,
-    "solar_system_name": "Maila",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 113410615,
-      "character_name": "Igetpaid",
-      "corporation_id": 98615823,
-      "corporation_name": "We Broke The Game",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140331190/",
-    "total_value": 13221588675.18,
-    "final_attacker": {
-      "character_name": "Blan",
-      "corporation_name": "Best Cool Stories",
-      "alliance_name": null,
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140328965,
-    "killmail_hash": "e3d5d2500d62f817aeeee92deb28b283db767b27",
-    "kill_time": "2026-12-04T03:14:39Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30001393,
-    "solar_system_name": "Malkalen",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 735878950,
-      "character_name": "Noro Aelkiota",
-      "corporation_id": 1018389948,
-      "corporation_name": "Dreddit",
-      "alliance_id": 498125261,
-      "alliance_name": "Test Alliance Please Ignore"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140328965/",
-    "total_value": 3545344272.49,
-    "final_attacker": {
-      "character_name": "soufy",
-      "corporation_name": "The Vendetta Mercenaries",
-      "alliance_name": "Vendetta Mercenary Group",
-      "ship_type_name": "Kronos"
-    }
-  },
-  {
-    "killmail_id": 140325956,
-    "killmail_hash": "adb2e685b197f44ee6efc3b4585bd53cf70e18b1",
-    "kill_time": "2026-12-03T23:51:55Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 2120817993,
-      "character_name": "Natalia Braun",
-      "corporation_id": 98824360,
-      "corporation_name": "RBK Core Mining Corporation",
-      "alliance_id": 99014548,
-      "alliance_name": "Project Oasis"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140325956/",
-    "total_value": 5221033233.79,
-    "final_attacker": {
-      "character_name": "GeassCC",
-      "corporation_name": "Nekogame",
-      "alliance_name": "COASTAL BROTHERHOOD",
-      "ship_type_name": "Gaia"
-    }
-  },
-  {
-    "killmail_id": 140323178,
-    "killmail_hash": "b7e13eb7e7d14e4590692a17b773b99ece3f7905",
-    "kill_time": "2026-12-03T20:33:06Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30002645,
-    "solar_system_name": "Carrou",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 685859535,
-      "character_name": "Auntie Matter",
-      "corporation_id": 98823452,
-      "corporation_name": "KHANID SPEARHEAD",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140323178/",
-    "total_value": 1349612440.01,
-    "final_attacker": {
-      "character_name": "IVnet IVnet",
-      "corporation_name": "jUST DO It..",
-      "alliance_name": null,
       "ship_type_name": "Widow"
     }
   }
