@@ -1,5 +1,135 @@
 [
   {
+    "killmail_id": 140488879,
+    "killmail_hash": "0fc0ae8799be1f45436fcc7e768e71fcf0f390cf",
+    "kill_time": "2026-12-12T03:14:17Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30002681,
+    "solar_system_name": "Deltole",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 1267252983,
+      "character_name": "AIexandria",
+      "corporation_id": 98555407,
+      "corporation_name": "From One Came Many",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140488879/",
+    "total_value": 9290100974.49,
+    "final_attacker": {
+      "character_name": "Sorry I'm Deaf",
+      "corporation_name": "Slavers Union",
+      "alliance_name": "Something Really Pretentious",
+      "ship_type_name": "Talos"
+    }
+  },
+  {
+    "killmail_id": 140483903,
+    "killmail_hash": "04a18963a64dd13b9889b1ab4299b7f2abeecb56",
+    "kill_time": "2026-12-11T21:21:35Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30000153,
+    "solar_system_name": "Poinen",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 969515270,
+      "character_name": "ALPHAGENO CLONE",
+      "corporation_id": 98639155,
+      "corporation_name": "Elliptical Orbit Inc",
+      "alliance_id": 99011909,
+      "alliance_name": "Rusty Stargazers"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140483903/",
+    "total_value": 3721634855,
+    "final_attacker": {
+      "character_name": "Little Miss Stubborn",
+      "corporation_name": "Midget Mafia Contract Crew",
+      "alliance_name": "Novus Ordo.",
+      "ship_type_name": "Talos"
+    }
+  },
+  {
+    "killmail_id": 140479756,
+    "killmail_hash": "af62815c195962e9d3a8bc3c8a65c46e35fd2b05",
+    "kill_time": "2026-12-11T17:14:50Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30003556,
+    "solar_system_name": "Arton",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2121412405,
+      "character_name": "Wolfman Bridges",
+      "corporation_id": 98849652,
+      "corporation_name": "Pyrotheon Industries",
+      "alliance_id": 99010079,
+      "alliance_name": "Brave United"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140479756/",
+    "total_value": 8631913507.06,
+    "final_attacker": {
+      "character_name": "Maja Zateki",
+      "corporation_name": "i am puppy bear",
+      "alliance_name": null,
+      "ship_type_name": "Proteus"
+    }
+  },
+  {
+    "killmail_id": 140477649,
+    "killmail_hash": "6ca7e4e136cd9098ddee1ee462990b76e264d50a",
+    "kill_time": "2026-12-11T14:56:58Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2115794138,
+      "character_name": "Toxeus Oriki",
+      "corporation_id": 98552731,
+      "corporation_name": "The German Mining Inst.",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140477649/",
+    "total_value": 1565882394.69,
+    "final_attacker": {
+      "character_name": "Wild Valenok",
+      "corporation_name": "10 Potatoes",
+      "alliance_name": "Project Potato",
+      "ship_type_name": "Leshak"
+    }
+  },
+  {
+    "killmail_id": 140477556,
+    "killmail_hash": "ef8f72782a6e6b79124ae0dfb5a41cbda475c7bd",
+    "kill_time": "2026-12-11T14:52:48Z",
+    "ship_type_id": 28850,
+    "ship_type_name": "Ark",
+    "solar_system_id": 30000162,
+    "solar_system_name": "Maila",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 95258486,
+      "character_name": "Aurora Shouna",
+      "corporation_id": 1000165,
+      "corporation_name": "Hedion University",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140477556/",
+    "total_value": 7581986402.7,
+    "final_attacker": {
+      "character_name": "ThePiratEbay",
+      "corporation_name": "SoT",
+      "alliance_name": "DarkSide.",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140469236,
     "killmail_hash": "3ddc690a703f7c3c58a963459a429c2bac126fd7",
     "kill_time": "2026-12-11T01:48:47Z",
@@ -1089,266 +1219,6 @@
       "corporation_name": "Sebiestor Tribe",
       "alliance_name": null,
       "ship_type_name": "Kronos"
-    }
-  },
-  {
-    "killmail_id": 140350474,
-    "killmail_hash": "cb35b8edf7f77a52ce7b354185dc87d4e154ffb2",
-    "kill_time": "2026-12-05T05:33:39Z",
-    "ship_type_id": 28846,
-    "ship_type_name": "Nomad",
-    "solar_system_id": 30000656,
-    "solar_system_name": "ARG-3R",
-    "region_name": "Scalding Pass",
-    "victim": {
-      "character_id": 2122780897,
-      "character_name": "Tsukai DK",
-      "corporation_id": 98785612,
-      "corporation_name": "Roxy Migurdia Greyrat",
-      "alliance_id": 99008165,
-      "alliance_name": "Young Miners Christian Association"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140350474/",
-    "total_value": 10230993395.92,
-    "final_attacker": {
-      "character_name": "Sally Pandora",
-      "corporation_name": "Temple of Tuvan Orth",
-      "alliance_name": "Guardians of Tranquility",
-      "ship_type_name": "Purifier"
-    }
-  },
-  {
-    "killmail_id": 140349773,
-    "killmail_hash": "176901338cf9bc2be516baf987d50c2449fa30e4",
-    "kill_time": "2026-12-05T04:41:34Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30003726,
-    "solar_system_name": "Y-MPWL",
-    "region_name": "Providence",
-    "victim": {
-      "character_id": 2115009568,
-      "character_name": "Zyla Ward",
-      "corporation_id": 1588647992,
-      "corporation_name": "Xoth Inc",
-      "alliance_id": 99010240,
-      "alliance_name": "The Curatores Veritatis Auxiliary"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140349773/",
-    "total_value": 1449543617.46,
-    "final_attacker": {
-      "character_name": "Rofl- Chopper",
-      "corporation_name": "Seventeenth Battalion",
-      "alliance_name": "Honorable Third Party",
-      "ship_type_name": "Widow"
-    }
-  },
-  {
-    "killmail_id": 140349118,
-    "killmail_hash": "abc42395960db94917da99380a06619c5ffa8d03",
-    "kill_time": "2026-12-05T04:00:06Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30045314,
-    "solar_system_name": "Kinakka",
-    "region_name": "Black Rise",
-    "victim": {
-      "character_id": 92569498,
-      "character_name": "Fezline Wiggins",
-      "corporation_id": 98842770,
-      "corporation_name": "The Amelius colony",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140349118/",
-    "total_value": 1344673452.54,
-    "final_attacker": {
-      "character_name": "Garin Kylon",
-      "corporation_name": "Kanye McWest Industries",
-      "alliance_name": null,
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140346054,
-    "killmail_hash": "38e36f26266b9aafa0161ecf49a0476ffdd21c7e",
-    "kill_time": "2026-12-05T00:18:43Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30005196,
-    "solar_system_name": "Ahbazon",
-    "region_name": "Genesis",
-    "victim": {
-      "character_id": 95876859,
-      "character_name": "Minotourious",
-      "corporation_id": 1000044,
-      "corporation_name": "School of Applied Knowledge",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140346054/",
-    "total_value": 2249697453.02,
-    "final_attacker": {
-      "character_name": "EF Beta",
-      "corporation_name": "Endless-Fury",
-      "alliance_name": "Ahbazon-Prime",
-      "ship_type_name": "Exequror Navy Issue"
-    }
-  },
-  {
-    "killmail_id": 140344367,
-    "killmail_hash": "c33ffb3d521b7dff51ee1e41d5bda0829f946603",
-    "kill_time": "2026-12-04T22:29:31Z",
-    "ship_type_id": 20183,
-    "ship_type_name": "Providence",
-    "solar_system_id": 30000153,
-    "solar_system_name": "Poinen",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 90804421,
-      "character_name": "Jakar Hellfar",
-      "corporation_id": 98581742,
-      "corporation_name": "Spustipar",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140344367/",
-    "total_value": 8950952257.65,
-    "final_attacker": {
-      "character_name": "Little Miss Jealous",
-      "corporation_name": "Midget Mafia Contract Crew",
-      "alliance_name": "Novus Ordo.",
-      "ship_type_name": "Talos"
-    }
-  },
-  {
-    "killmail_id": 140343024,
-    "killmail_hash": "fb796c00c4c550252f4c2e9998e23c5cc2b62516",
-    "kill_time": "2026-12-04T21:18:15Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30003044,
-    "solar_system_name": "Elarel",
-    "region_name": "Everyshore",
-    "victim": {
-      "character_id": 2118838733,
-      "character_name": "Bob the Agent",
-      "corporation_id": 98805195,
-      "corporation_name": "Lightyears Apart",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140343024/",
-    "total_value": 1617351565.86,
-    "final_attacker": {
-      "character_name": "Tefkros",
-      "corporation_name": "Dark Chapter",
-      "alliance_name": "Transgress",
-      "ship_type_name": "Ikitursa"
-    }
-  },
-  {
-    "killmail_id": 140338670,
-    "killmail_hash": "65c65447e576bc578ab515f361524d63d9951ec8",
-    "kill_time": "2026-12-04T17:30:15Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30001398,
-    "solar_system_name": "Aunenen",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 2124857966,
-      "character_name": "Aruse Caur Patrouette",
-      "corporation_id": 1000169,
-      "corporation_name": "Center for Advanced Studies",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140338670/",
-    "total_value": 1535407969.84,
-    "final_attacker": {
-      "character_name": "Neris Minmataris",
-      "corporation_name": "10 Potatoes",
-      "alliance_name": "Project Potato",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140338567,
-    "killmail_hash": "337bfa0b60824bb5f8c3dec42921d8068e4be2cb",
-    "kill_time": "2026-12-04T17:22:27Z",
-    "ship_type_id": 34328,
-    "ship_type_name": "Bowhead",
-    "solar_system_id": 30005196,
-    "solar_system_name": "Ahbazon",
-    "region_name": "Genesis",
-    "victim": {
-      "character_id": 300158948,
-      "character_name": "Andy Lancer",
-      "corporation_id": 98818601,
-      "corporation_name": "Cult of Magik",
-      "alliance_id": 99014712,
-      "alliance_name": "Congregation of Magiks"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140338567/",
-    "total_value": 2504705141.29,
-    "final_attacker": {
-      "character_name": "EF Alpha",
-      "corporation_name": "Endless-Fury",
-      "alliance_name": "Ahbazon-Prime",
-      "ship_type_name": "Exequror Navy Issue"
-    }
-  },
-  {
-    "killmail_id": 140336844,
-    "killmail_hash": "070225deb564f1030154d5c698e5f24a66a9daf9",
-    "kill_time": "2026-12-04T15:34:39Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30004246,
-    "solar_system_name": "Vehan",
-    "region_name": "Aridia",
-    "victim": {
-      "character_id": 2122971171,
-      "character_name": "Minor-Borg",
-      "corporation_id": 98316453,
-      "corporation_name": "Outfit 418",
-      "alliance_id": 99010265,
-      "alliance_name": "Blue Loot Not Included"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140336844/",
-    "total_value": 5184771588.48,
-    "final_attacker": {
-      "character_name": "Fercent Audeles",
-      "corporation_name": "RadioActivia",
-      "alliance_name": "LowSechnaya Sholupen",
-      "ship_type_name": "Phoenix"
-    }
-  },
-  {
-    "killmail_id": 140336778,
-    "killmail_hash": "1a43c4016c2d863324c9638ed58796742eb965a9",
-    "kill_time": "2026-12-04T15:29:47Z",
-    "ship_type_id": 28850,
-    "ship_type_name": "Ark",
-    "solar_system_id": 30003681,
-    "solar_system_name": "DO6H-Q",
-    "region_name": "Fade",
-    "victim": {
-      "character_id": 91426574,
-      "character_name": "Poker Face Pervy",
-      "corporation_id": 98593174,
-      "corporation_name": "Pyke Syndicate",
-      "alliance_id": 1042504553,
-      "alliance_name": "Solyaris Chtonium"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140336778/",
-    "total_value": 6161185403.35,
-    "final_attacker": {
-      "character_name": "BeeJay Rebel",
-      "corporation_name": "Star Frontiers",
-      "alliance_name": "Brotherhood of Spacers",
-      "ship_type_name": "Widow"
     }
   }
 ]
