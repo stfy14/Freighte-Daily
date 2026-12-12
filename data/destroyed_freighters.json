@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140506511,
+    "killmail_hash": "e3092afde9d53867dc7648f231b608d33e978aa7",
+    "kill_time": "2026-12-12T21:11:29Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30004042,
+    "solar_system_name": "DY-F70",
+    "region_name": "Cloud Ring",
+    "victim": {
+      "character_id": 2121953900,
+      "character_name": "Narkissa",
+      "corporation_id": 98571108,
+      "corporation_name": "Siromanci",
+      "alliance_id": 1900696668,
+      "alliance_name": "The Initiative."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140506511/",
+    "total_value": 1350811312.86,
+    "final_attacker": {
+      "character_name": "Argon Trime",
+      "corporation_name": "Instantaneous Detonation",
+      "alliance_name": null,
+      "ship_type_name": "Legion"
+    }
+  },
+  {
+    "killmail_id": 140494131,
+    "killmail_hash": "3074eb5b074fad0cdc03070308a9689e700c5a9e",
+    "kill_time": "2026-12-12T10:37:31Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30000140,
+    "solar_system_name": "Maurasi",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 2117916705,
+      "character_name": "Hanperaert en Cedoulain",
+      "corporation_id": 98667937,
+      "corporation_name": "Kaliber 1328 Corporation",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140494131/",
+    "total_value": 2031133445.65,
+    "final_attacker": {
+      "character_name": "Amadeo Giannini",
+      "corporation_name": "Sebiestor Tribe",
+      "alliance_name": null,
+      "ship_type_name": "Maelstrom"
+    }
+  },
+  {
+    "killmail_id": 140490791,
+    "killmail_hash": "60c7f46cbb76aa5f059b81a47cc085929e5e6f55",
+    "kill_time": "2026-12-12T05:50:18Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30004973,
+    "solar_system_name": "Caslemon",
+    "region_name": "Essence",
+    "victim": {
+      "character_id": 2121866912,
+      "character_name": "gaoanzhongzhuan",
+      "corporation_id": 1000044,
+      "corporation_name": "School of Applied Knowledge",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140490791/",
+    "total_value": 1901974591.37,
+    "final_attacker": {
+      "character_name": "Tyicus Maularent",
+      "corporation_name": "StatiC Ex.",
+      "alliance_name": "Ninja Unicorns with Huge Horns",
+      "ship_type_name": "Maelstrom"
+    }
+  },
+  {
     "killmail_id": 140488879,
     "killmail_hash": "0fc0ae8799be1f45436fcc7e768e71fcf0f390cf",
     "kill_time": "2026-12-12T03:14:17Z",
@@ -959,266 +1037,6 @@
       "corporation_name": "Murder Hobos.",
       "alliance_name": null,
       "ship_type_name": "Widow"
-    }
-  },
-  {
-    "killmail_id": 140371052,
-    "killmail_hash": "83379873ad108b271e22f35da7bef0f322147e8f",
-    "kill_time": "2026-12-05T23:36:35Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002388,
-    "solar_system_name": "Oddelulf",
-    "region_name": "Molden Heath",
-    "victim": {
-      "character_id": 2123406286,
-      "character_name": "Duwst Buwny",
-      "corporation_id": 98812701,
-      "corporation_name": "Coney Industries",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140371052/",
-    "total_value": 8446903257.38,
-    "final_attacker": {
-      "character_name": "Ant Onim",
-      "corporation_name": "Biological Hazard.",
-      "alliance_name": null,
-      "ship_type_name": "Bane"
-    }
-  },
-  {
-    "killmail_id": 140370134,
-    "killmail_hash": "e73f4cb43ae4c95ca0025c5d26fdd510bec65b88",
-    "kill_time": "2026-12-05T22:37:44Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30003470,
-    "solar_system_name": "Odebeinn",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 2115885911,
-      "character_name": "nikio Parmala",
-      "corporation_id": 1000045,
-      "corporation_name": "Science and Trade Institute",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140370134/",
-    "total_value": 7800620173.46,
-    "final_attacker": {
-      "character_name": "Blanc Neige",
-      "corporation_name": "Shining Tears v2.0",
-      "alliance_name": null,
-      "ship_type_name": "Leshak"
-    }
-  },
-  {
-    "killmail_id": 140367608,
-    "killmail_hash": "2e7a0153408c6d64d3570ba8f93bdbccfcc53b67",
-    "kill_time": "2026-12-05T21:02:33Z",
-    "ship_type_id": 20183,
-    "ship_type_name": "Providence",
-    "solar_system_id": 30003467,
-    "solar_system_name": "Frulegur",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 2123946259,
-      "character_name": "Karim Fiosso",
-      "corporation_id": 98154172,
-      "corporation_name": "Nether Guards",
-      "alliance_id": 99007887,
-      "alliance_name": "Brotherhood of Spacers"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140367608/",
-    "total_value": 1440712031.68,
-    "final_attacker": {
-      "character_name": "CATYPH",
-      "corporation_name": "Russian SOBR",
-      "alliance_name": null,
-      "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140363648,
-    "killmail_hash": "a4961f7da85101da762531d367dbacb53cefb614",
-    "kill_time": "2026-12-05T18:45:08Z",
-    "ship_type_id": 28846,
-    "ship_type_name": "Nomad",
-    "solar_system_id": 30000153,
-    "solar_system_name": "Poinen",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 90396366,
-      "character_name": "Michka Dundu",
-      "corporation_id": 267720933,
-      "corporation_name": "U.C.I.G.",
-      "alliance_id": 1683694957,
-      "alliance_name": "COASTAL BROTHERHOOD"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140363648/",
-    "total_value": 7166284846.69,
-    "final_attacker": {
-      "character_name": "Little Miss Greedy",
-      "corporation_name": "Midget Mafia Contract Crew",
-      "alliance_name": "Novus Ordo.",
-      "ship_type_name": "Talos"
-    }
-  },
-  {
-    "killmail_id": 140363004,
-    "killmail_hash": "62e2811ef7c20df9af103332b8f2ceb7735f481f",
-    "kill_time": "2026-12-05T18:19:51Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30001398,
-    "solar_system_name": "Aunenen",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 2124857966,
-      "character_name": "Aruse Caur Patrouette",
-      "corporation_id": 1000169,
-      "corporation_name": "Center for Advanced Studies",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140363004/",
-    "total_value": 1538947022.13,
-    "final_attacker": {
-      "character_name": "drones man",
-      "corporation_name": "The Ring Sting",
-      "alliance_name": "ur dunked",
-      "ship_type_name": "Panther"
-    }
-  },
-  {
-    "killmail_id": 140354571,
-    "killmail_hash": "567d809d1ba2c5669348489da64b8fdb007e3e5b",
-    "kill_time": "2026-12-05T10:54:44Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2116412097,
-      "character_name": "Melissa Mana",
-      "corporation_id": 98280176,
-      "corporation_name": "Feuersturm am Rhein",
-      "alliance_id": 99014695,
-      "alliance_name": "Blackout Protocol"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140354571/",
-    "total_value": 3537346035.1,
-    "final_attacker": {
-      "character_name": "JINTSUU",
-      "corporation_name": "Emergency Temporal Shift.",
-      "alliance_name": "Gimme Da Loot",
-      "ship_type_name": "Catalyst"
-    }
-  },
-  {
-    "killmail_id": 140353958,
-    "killmail_hash": "81aabb8fa1c57c150558ee4f3a98fa1a31a76275",
-    "kill_time": "2026-12-05T10:10:55Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30002765,
-    "solar_system_name": "Sivala",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 95662517,
-      "character_name": "Falconice Saisima",
-      "corporation_id": 98686314,
-      "corporation_name": "Violator The Clown",
-      "alliance_id": 99008985,
-      "alliance_name": "Seker Matar"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140353958/",
-    "total_value": 3265671762.79,
-    "final_attacker": {
-      "character_name": "Amadeo Giannini",
-      "corporation_name": "Sebiestor Tribe",
-      "alliance_name": null,
-      "ship_type_name": "Kronos"
-    }
-  },
-  {
-    "killmail_id": 140353489,
-    "killmail_hash": "e3ce18929b979f037124e139e0767da5871ce88a",
-    "kill_time": "2026-12-05T09:39:41Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2124027663,
-      "character_name": "Emjaroka Mckay",
-      "corporation_id": 1000044,
-      "corporation_name": "School of Applied Knowledge",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140353489/",
-    "total_value": 1999630736.92,
-    "final_attacker": {
-      "character_name": "Walther Fizzleblade",
-      "corporation_name": "1337 PeeVeePee Inc",
-      "alliance_name": "Young Miners Christian Association",
-      "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140353170,
-    "killmail_hash": "3d399ddab0af7731afd7b1f59f89be3a6c90f974",
-    "kill_time": "2026-12-05T09:20:22Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 93810010,
-      "character_name": "Sona Alt",
-      "corporation_id": 98297788,
-      "corporation_name": "Indigo-Moon",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140353170/",
-    "total_value": 3420146309.8,
-    "final_attacker": {
-      "character_name": "Jack Fizzleblade",
-      "corporation_name": "1337 PeeVeePee Inc",
-      "alliance_name": "Young Miners Christian Association",
-      "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140352802,
-    "killmail_hash": "bb9d7ba38caa8fd6b23afdf89dcf71307fd21086",
-    "kill_time": "2026-12-05T08:55:55Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2123022161,
-      "character_name": "Kwoth Valarian",
-      "corporation_id": 98802456,
-      "corporation_name": "The Prime Night Club Collective",
-      "alliance_id": 99014221,
-      "alliance_name": "Weapons of Mass Logistics"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140352802/",
-    "total_value": 1538798645.64,
-    "final_attacker": {
-      "character_name": "Amadeo Giannini",
-      "corporation_name": "Sebiestor Tribe",
-      "alliance_name": null,
-      "ship_type_name": "Kronos"
     }
   }
 ]
