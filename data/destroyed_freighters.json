@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140586164,
+    "killmail_hash": "6c39c44f0dafc520e69510f2a45c794262332352",
+    "kill_time": "2026-12-17T03:52:49Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30004710,
+    "solar_system_name": "1DH-SX",
+    "region_name": "Delve",
+    "victim": {
+      "character_id": 2114227084,
+      "character_name": "godlike62 Geng",
+      "corporation_id": 98736270,
+      "corporation_name": "BTCSI",
+      "alliance_id": 99014783,
+      "alliance_name": "Wings Freedom."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140586164/",
+    "total_value": 3013835501.89,
+    "final_attacker": {
+      "character_name": "Chosen One Erkkinen",
+      "corporation_name": "Dawn Patrolers",
+      "alliance_name": "Seker Matar",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
     "killmail_id": 140581501,
     "killmail_hash": "361da92e4bf288461a413bcae196fb023b0ff3e9",
     "kill_time": "2026-12-16T21:01:58Z",
@@ -985,136 +1011,6 @@
       "corporation_name": "Baba Yagas",
       "alliance_name": "The Initiative.",
       "ship_type_name": "Oracle"
-    }
-  },
-  {
-    "killmail_id": 140453143,
-    "killmail_hash": "9c8076164302128d74919886301e6dff58ee7321",
-    "kill_time": "2026-12-10T05:03:56Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002647,
-    "solar_system_name": "Ignoitton",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2122012874,
-      "character_name": "NGEX5",
-      "corporation_id": 98810705,
-      "corporation_name": "Maxx-C",
-      "alliance_id": 99014305,
-      "alliance_name": "Yu-Gi-Oh Duel"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140453143/",
-    "total_value": 6904675469.9,
-    "final_attacker": {
-      "character_name": "Nathan Dovanna",
-      "corporation_name": "The Terrifying League Of Dog Fort",
-      "alliance_name": "Deepwater Hooligans",
-      "ship_type_name": "Zirnitra"
-    }
-  },
-  {
-    "killmail_id": 140453138,
-    "killmail_hash": "b9b3bc94215b050f8cde378e75c1b6178044cba0",
-    "kill_time": "2026-12-10T05:03:33Z",
-    "ship_type_id": 28850,
-    "ship_type_name": "Ark",
-    "solar_system_id": 30002647,
-    "solar_system_name": "Ignoitton",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2121270887,
-      "character_name": "SCP9400",
-      "corporation_id": 98810705,
-      "corporation_name": "Maxx-C",
-      "alliance_id": 99014305,
-      "alliance_name": "Yu-Gi-Oh Duel"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140453138/",
-    "total_value": 6448679391.06,
-    "final_attacker": {
-      "character_name": "Nathan Dovanna",
-      "corporation_name": "The Terrifying League Of Dog Fort",
-      "alliance_name": "Deepwater Hooligans",
-      "ship_type_name": "Zirnitra"
-    }
-  },
-  {
-    "killmail_id": 140450878,
-    "killmail_hash": "29ed4ae3397848ff8ec275d83e6203b811f0fb61",
-    "kill_time": "2026-12-10T01:37:44Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30002661,
-    "solar_system_name": "Botane",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2118649343,
-      "character_name": "Randon Deimos",
-      "corporation_id": 98611378,
-      "corporation_name": "Vikverji Cooperative",
-      "alliance_id": 99009127,
-      "alliance_name": "M0FA Club"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140450878/",
-    "total_value": 1596341960.99,
-    "final_attacker": {
-      "character_name": "zz bottoms",
-      "corporation_name": "The Priesthood",
-      "alliance_name": "WeR4",
-      "ship_type_name": "Vargur"
-    }
-  },
-  {
-    "killmail_id": 140450105,
-    "killmail_hash": "cb40fa4c76f19a3aa6d4ca2b692fcacf505dd045",
-    "kill_time": "2026-12-10T00:19:14Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002981,
-    "solar_system_name": "Halmah",
-    "region_name": "Devoid",
-    "victim": {
-      "character_id": 92906772,
-      "character_name": "Marsilles Leusten",
-      "corporation_id": 98815500,
-      "corporation_name": "The Minute man",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140450105/",
-    "total_value": 15464620819.59,
-    "final_attacker": {
-      "character_name": "The Struiksniper",
-      "corporation_name": "The Terrifying League Of Dog Fort",
-      "alliance_name": "Deepwater Hooligans",
-      "ship_type_name": "Karura"
-    }
-  },
-  {
-    "killmail_id": 140449890,
-    "killmail_hash": "5165f4cf25725e762a964d9c7ffb1eab96f33afe",
-    "kill_time": "2026-12-09T23:59:36Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30000144,
-    "solar_system_name": "Perimeter",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2120665758,
-      "character_name": "Luna Kies Oriki",
-      "corporation_id": 658215988,
-      "corporation_name": "inderpendent manufacturing operations",
-      "alliance_id": 237669767,
-      "alliance_name": "Amen Anera"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140449890/",
-    "total_value": 1658310072.73,
-    "final_attacker": {
-      "character_name": "Amadeo Giannini",
-      "corporation_name": "Sebiestor Tribe",
-      "alliance_name": null,
-      "ship_type_name": "Maelstrom"
     }
   }
 ]
