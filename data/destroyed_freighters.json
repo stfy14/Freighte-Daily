@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140637362,
+    "killmail_hash": "a15403f73b49eded5a9725198cc5736b86b2e1e3",
+    "kill_time": "2026-12-19T19:53:52Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 31001976,
+    "solar_system_name": "J103453",
+    "region_name": "E-R00025",
+    "victim": {
+      "character_id": 96630153,
+      "character_name": "Lone Wanger",
+      "corporation_id": 98504902,
+      "corporation_name": "Shadow Flight",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140637362/",
+    "total_value": 1549094833.43,
+    "final_attacker": {
+      "character_name": "Fashion c",
+      "corporation_name": "Proudly Snoring",
+      "alliance_name": "Ministry of Inappropriate Footwork",
+      "ship_type_name": "Drekavac"
+    }
+  },
+  {
     "killmail_id": 140626287,
     "killmail_hash": "6c1c657386640c085967ffd5a3793496dd371f32",
     "kill_time": "2026-12-19T10:52:19Z",
@@ -1089,32 +1115,6 @@
       "corporation_name": "Cracked Out",
       "alliance_name": "Honkai Star Rail.",
       "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140506511,
-    "killmail_hash": "e3092afde9d53867dc7648f231b608d33e978aa7",
-    "kill_time": "2026-12-12T21:11:29Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30004042,
-    "solar_system_name": "DY-F70",
-    "region_name": "Cloud Ring",
-    "victim": {
-      "character_id": 2121953900,
-      "character_name": "Narkissa",
-      "corporation_id": 98571108,
-      "corporation_name": "Siromanci",
-      "alliance_id": 1900696668,
-      "alliance_name": "The Initiative."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140506511/",
-    "total_value": 1350811312.86,
-    "final_attacker": {
-      "character_name": "Argon Trime",
-      "corporation_name": "Instantaneous Detonation",
-      "alliance_name": null,
-      "ship_type_name": "Legion"
     }
   }
 ]
