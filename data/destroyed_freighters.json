@@ -1038,57 +1038,5 @@
       "alliance_name": "The Conference",
       "ship_type_name": "Catalyst"
     }
-  },
-  {
-    "killmail_id": 140530611,
-    "killmail_hash": "596db8585b27bbc4bde57ebc744e09156a1a6e5c",
-    "kill_time": "2026-12-13T21:20:29Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30004351,
-    "solar_system_name": "8-4GQM",
-    "region_name": "Branch",
-    "victim": {
-      "character_id": 2118851585,
-      "character_name": "Toroloco",
-      "corporation_id": 98474987,
-      "corporation_name": "The Black Crow Bandits",
-      "alliance_id": 1727758877,
-      "alliance_name": "Northern Coalition."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140530611/",
-    "total_value": 4629616204.09,
-    "final_attacker": {
-      "character_name": "Michael Pancake",
-      "corporation_name": "Beach Boys",
-      "alliance_name": "The Minions.",
-      "ship_type_name": "Hurricane Fleet Issue"
-    }
-  },
-  {
-    "killmail_id": 140529830,
-    "killmail_hash": "0ad1e315d12cf7dad15b0455e423792e691ffb31",
-    "kill_time": "2026-12-13T20:39:13Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002647,
-    "solar_system_name": "Ignoitton",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2123976692,
-      "character_name": "killpilot",
-      "corporation_id": 98820028,
-      "corporation_name": "Ashlars Services Corporation",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140529830/",
-    "total_value": 10070391509.01,
-    "final_attacker": {
-      "character_name": "Laika Depandora",
-      "corporation_name": "Next Frontier",
-      "alliance_name": "Wreckflix and chill",
-      "ship_type_name": "Hound"
-    }
   }
 ]
