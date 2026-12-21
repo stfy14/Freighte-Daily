@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140669799,
+    "killmail_hash": "981a51a37c984c30004a6175c838f07da26960f7",
+    "kill_time": "2026-12-21T03:27:51Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30002647,
+    "solar_system_name": "Ignoitton",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 2123320163,
+      "character_name": "Kanatonen Tawate",
+      "corporation_id": 98833816,
+      "corporation_name": "Angry Bandits",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140669799/",
+    "total_value": 24962079164.25,
+    "final_attacker": {
+      "character_name": "Salt Machin3",
+      "corporation_name": "Murder Hobos.",
+      "alliance_name": null,
+      "ship_type_name": "Widow"
+    }
+  },
+  {
+    "killmail_id": 140669007,
+    "killmail_hash": "5683053f0d1bfcd27a1eaed5f8a229010a31dae7",
+    "kill_time": "2026-12-21T02:20:44Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2114503510,
+      "character_name": "Ezawa Noraus",
+      "corporation_id": 98676515,
+      "corporation_name": "The Cartel Of Solitude-Aridia",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140669007/",
+    "total_value": 2325834111.87,
+    "final_attacker": {
+      "character_name": "GeassCC",
+      "corporation_name": "Nekogame",
+      "alliance_name": "COASTAL BROTHERHOOD",
+      "ship_type_name": "Gaia"
+    }
+  },
+  {
     "killmail_id": 140652153,
     "killmail_hash": "e4ee87cd08d293d95c476c9cb5fba82911c40eae",
     "kill_time": "2026-12-20T09:36:30Z",
