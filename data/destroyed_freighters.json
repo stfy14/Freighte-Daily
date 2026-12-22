@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140683757,
+    "killmail_hash": "603844b51a251ae154df51066ad2e65aca9a61aa",
+    "kill_time": "2026-12-21T21:41:03Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30002645,
+    "solar_system_name": "Carrou",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 95255794,
+      "character_name": "Amadina Finch",
+      "corporation_id": 98796309,
+      "corporation_name": "Skuf-Cargo",
+      "alliance_id": 99012019,
+      "alliance_name": "Can i bring my Drake..."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140683757/",
+    "total_value": 25746793270.49,
+    "final_attacker": {
+      "character_name": "Herbiderpi",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140674229,
     "killmail_hash": "e647a9fbbe37043568600263eac30a89b5d7041b",
     "kill_time": "2026-12-21T10:54:20Z",
@@ -1140,32 +1166,6 @@
       "character_name": "Dankguy",
       "corporation_name": "Lowlife.",
       "alliance_name": "Snuffed Out",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140545150,
-    "killmail_hash": "40beb9a7393fcd552758e1be8b89ec5afd85e01f",
-    "kill_time": "2026-12-14T18:12:27Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002555,
-    "solar_system_name": "Eifer",
-    "region_name": "Heimatar",
-    "victim": {
-      "character_id": 2122645741,
-      "character_name": "Euphratus Zlc",
-      "corporation_id": 98263092,
-      "corporation_name": "Black Horizon Research",
-      "alliance_id": 99014829,
-      "alliance_name": "Choked Out"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140545150/",
-    "total_value": 15831857234.88,
-    "final_attacker": {
-      "character_name": "Raila Karismaki",
-      "corporation_name": "Your Rent is Due",
-      "alliance_name": "Beyond Redemption.",
       "ship_type_name": "Redeemer"
     }
   }
