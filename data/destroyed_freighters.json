@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140702369,
+    "killmail_hash": "74634268d199518307a57c1e7eb3bcc2a67f4904",
+    "kill_time": "2026-12-22T21:46:55Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30001402,
+    "solar_system_name": "Passari",
+    "region_name": "Lonetrek",
+    "victim": {
+      "character_id": 91389390,
+      "character_name": "Eligh Brandel",
+      "corporation_id": 98843288,
+      "corporation_name": "Frontiers Exploration",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140702369/",
+    "total_value": 8548093153.09,
+    "final_attacker": {
+      "character_name": "Tdiamond",
+      "corporation_name": "The Last Rites",
+      "alliance_name": "Fraternity.",
+      "ship_type_name": "Muninn"
+    }
+  },
+  {
+    "killmail_id": 140701369,
+    "killmail_hash": "eda65de4d884be197adea947b4bcd9de6e249a85",
+    "kill_time": "2026-12-22T20:53:42Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30001398,
+    "solar_system_name": "Aunenen",
+    "region_name": "Lonetrek",
+    "victim": {
+      "character_id": 94814976,
+      "character_name": "Carter Sadow",
+      "corporation_id": 98850269,
+      "corporation_name": "Praetorian Defense Industies",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140701369/",
+    "total_value": 2114195628.45,
+    "final_attacker": {
+      "character_name": "K Vicemen",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
+    "killmail_id": 140699885,
+    "killmail_hash": "710abe1c2018c172eb5da9911bf1950212748a77",
+    "kill_time": "2026-12-22T19:21:48Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 93756529,
+      "character_name": "Shyvia Malfus",
+      "corporation_id": 98801067,
+      "corporation_name": "Voidcharter Industries",
+      "alliance_id": 99015022,
+      "alliance_name": "Black Ribbit"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140699885/",
+    "total_value": 1549887404.69,
+    "final_attacker": {
+      "character_name": "Fyrsta",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
     "killmail_id": 140692531,
     "killmail_hash": "cfcd9679d51b7ca70333c94894e8f10ff99760a3",
     "kill_time": "2026-12-22T10:49:44Z",
@@ -283,6 +361,32 @@
       "corporation_name": "Lowlife.",
       "alliance_name": "Snuffed Out",
       "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140682546,
+    "killmail_hash": "b8f200c54f94e7689a49c28866c836a12e25e5e9",
+    "kill_time": "2026-12-21T20:17:52Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30001398,
+    "solar_system_name": "Aunenen",
+    "region_name": "Lonetrek",
+    "victim": {
+      "character_id": 2124726530,
+      "character_name": "Nikiri Tokila",
+      "corporation_id": 98661499,
+      "corporation_name": "Bora-Horza Gorbuchul Corporation",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140682546/",
+    "total_value": 1352314533.86,
+    "final_attacker": {
+      "character_name": "Bluemelon",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Marshal"
     }
   },
   {
@@ -1141,84 +1245,6 @@
       "corporation_name": "L.E.G.I.O.N",
       "alliance_name": null,
       "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140566706,
-    "killmail_hash": "2a7a2e6a0f23bd24c96f617e321f57cd3cb55d43",
-    "kill_time": "2026-12-15T23:24:56Z",
-    "ship_type_id": 28848,
-    "ship_type_name": "Anshar",
-    "solar_system_id": 30001398,
-    "solar_system_name": "Aunenen",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 96359377,
-      "character_name": "Miles Austen",
-      "corporation_id": 1000172,
-      "corporation_name": "Pator Tech School",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140566706/",
-    "total_value": 7017535202.06,
-    "final_attacker": {
-      "character_name": "Dankguy",
-      "corporation_name": "Lowlife.",
-      "alliance_name": "Snuffed Out",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140565694,
-    "killmail_hash": "dc0d5e447ff440af218a88c7342bf18b6393f997",
-    "kill_time": "2026-12-15T21:55:12Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30005196,
-    "solar_system_name": "Ahbazon",
-    "region_name": "Genesis",
-    "victim": {
-      "character_id": 2119099967,
-      "character_name": "Al6490",
-      "corporation_id": 98842498,
-      "corporation_name": "Galactic Frontier Ventures",
-      "alliance_id": 99011291,
-      "alliance_name": "Cosmos Origins"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140565694/",
-    "total_value": 10420488278.03,
-    "final_attacker": {
-      "character_name": "Kekistani Refugee",
-      "corporation_name": "Center for Advanced Studies",
-      "alliance_name": null,
-      "ship_type_name": "Tornado"
-    }
-  },
-  {
-    "killmail_id": 140565190,
-    "killmail_hash": "3005b919ce086453714bc9a0a27bf093afd46632",
-    "kill_time": "2026-12-15T21:26:53Z",
-    "ship_type_id": 34328,
-    "ship_type_name": "Bowhead",
-    "solar_system_id": 30003005,
-    "solar_system_name": "Uktiad",
-    "region_name": "Devoid",
-    "victim": {
-      "character_id": 94782343,
-      "character_name": "Guardsman224 Ijonen",
-      "corporation_id": 98842151,
-      "corporation_name": "Free Van Zandt Militia",
-      "alliance_id": 99015130,
-      "alliance_name": "Free State of VAN ZANDT"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140565190/",
-    "total_value": 2661345509.75,
-    "final_attacker": {
-      "character_name": "Tarkis",
-      "corporation_name": "The Tuskers",
-      "alliance_name": "The Tuskers Co.",
-      "ship_type_name": "Vargur"
     }
   }
 ]
