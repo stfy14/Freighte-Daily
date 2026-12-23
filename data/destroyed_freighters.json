@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140709671,
+    "killmail_hash": "84919f4f4acfa2e85f0417b1e687711829565296",
+    "kill_time": "2026-12-23T10:46:49Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30000240,
+    "solar_system_name": "4-HWWF",
+    "region_name": "Vale of the Silent",
+    "victim": {
+      "character_id": 2118132678,
+      "character_name": "SH6X",
+      "corporation_id": 98598862,
+      "corporation_name": "Chaos arbiter",
+      "alliance_id": 99003581,
+      "alliance_name": "Fraternity."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140709671/",
+    "total_value": 13691995029.05,
+    "final_attacker": {
+      "character_name": "Odyssey 2049",
+      "corporation_name": "Whiskers of Doom.",
+      "alliance_name": null,
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140707330,
+    "killmail_hash": "2b7f02379f59b9a5dfcc57fc828fa22a02b9efad",
+    "kill_time": "2026-12-23T05:33:06Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30003681,
+    "solar_system_name": "DO6H-Q",
+    "region_name": "Fade",
+    "victim": {
+      "character_id": 2124654023,
+      "character_name": "Tiffany II",
+      "corporation_id": 98830385,
+      "corporation_name": "False Logistic Services",
+      "alliance_id": 99006125,
+      "alliance_name": "SLYCE Pirates"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140707330/",
+    "total_value": 10671103216.53,
+    "final_attacker": {
+      "character_name": "Rudzin",
+      "corporation_name": "Aegis Victorium",
+      "alliance_name": "The Initiative.",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140706464,
+    "killmail_hash": "1e476eea465c9acd2c86ee9ee49310afdf1f82c0",
+    "kill_time": "2026-12-23T04:04:27Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30002691,
+    "solar_system_name": "Crielere",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 95505001,
+      "character_name": "Al'Sahari Dharranm",
+      "corporation_id": 1000045,
+      "corporation_name": "Science and Trade Institute",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140706464/",
+    "total_value": 1426855225.76,
+    "final_attacker": {
+      "character_name": "Itsuka Kotori",
+      "corporation_name": "UEE Senate",
+      "alliance_name": "United Empire of Terra",
+      "ship_type_name": "Megathron"
+    }
+  },
+  {
     "killmail_id": 140702369,
     "killmail_hash": "74634268d199518307a57c1e7eb3bcc2a67f4904",
     "kill_time": "2026-12-22T21:46:55Z",
