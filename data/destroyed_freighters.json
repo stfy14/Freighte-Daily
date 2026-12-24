@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140715955,
+    "killmail_hash": "1a44f9b0a5649d1d75c746e0ac6ea36625a287fd",
+    "kill_time": "2026-12-23T19:07:57Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003956,
+    "solar_system_name": "60M-TG",
+    "region_name": "Querious",
+    "victim": {
+      "character_id": 1679664228,
+      "character_name": "boxxykiller",
+      "corporation_id": 98335809,
+      "corporation_name": "The Northerners",
+      "alliance_id": 99010468,
+      "alliance_name": "Weapons Of Mass Production."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140715955/",
+    "total_value": 1437497487.07,
+    "final_attacker": {
+      "character_name": "Lucian Veridan",
+      "corporation_name": "Super Villains",
+      "alliance_name": "Fraternity.",
+      "ship_type_name": "Vedmak"
+    }
+  },
+  {
     "killmail_id": 140715652,
     "killmail_hash": "d28b3e07332f47a39193f6d81ba4b2f6165cece7",
     "kill_time": "2026-12-23T18:46:35Z",
@@ -832,6 +858,32 @@
     }
   },
   {
+    "killmail_id": 140626909,
+    "killmail_hash": "d0b7d9447e5bed011f01fd1bca8af2480ac395a2",
+    "kill_time": "2026-12-19T11:56:14Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30002561,
+    "solar_system_name": "Auren",
+    "region_name": "Heimatar",
+    "victim": {
+      "character_id": 2114215806,
+      "character_name": "Rita Mails",
+      "corporation_id": 98578454,
+      "corporation_name": "Rita Mails Corporation",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140626909/",
+    "total_value": 1549873656.77,
+    "final_attacker": {
+      "character_name": "B0ZziLLa",
+      "corporation_name": "One Risky Click",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Cenotaph"
+    }
+  },
+  {
     "killmail_id": 140626287,
     "killmail_hash": "6c1c657386640c085967ffd5a3793496dd371f32",
     "kill_time": "2026-12-19T10:52:19Z",
@@ -1167,32 +1219,6 @@
       "corporation_name": "Dawn Patrolers",
       "alliance_name": "Seker Matar",
       "ship_type_name": "Widow"
-    }
-  },
-  {
-    "killmail_id": 140581501,
-    "killmail_hash": "361da92e4bf288461a413bcae196fb023b0ff3e9",
-    "kill_time": "2026-12-16T21:01:58Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30002813,
-    "solar_system_name": "Tama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2114251953,
-      "character_name": "Ima N'alt",
-      "corporation_id": 1000166,
-      "corporation_name": "Imperial Academy",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140581501/",
-    "total_value": 1396027242.97,
-    "final_attacker": {
-      "character_name": "bloodcaster Anthar",
-      "corporation_name": "Black Rabbits",
-      "alliance_name": "Black Rabbit.",
-      "ship_type_name": "Loki"
     }
   }
 ]
