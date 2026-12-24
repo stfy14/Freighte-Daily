@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140725001,
+    "killmail_hash": "1e0d59e0ef19df8c7cc653cee8b136eb081b7001",
+    "kill_time": "2026-12-24T07:40:32Z",
+    "ship_type_id": 28844,
+    "ship_type_name": "Rhea",
+    "solar_system_id": 30002723,
+    "solar_system_name": "Otou",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 94949552,
+      "character_name": "Elise Ekilsdotter",
+      "corporation_id": 384667640,
+      "corporation_name": "Black Frog Logistics",
+      "alliance_id": 1496500070,
+      "alliance_name": "Red-Frog"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140725001/",
+    "total_value": 9293618641.78,
+    "final_attacker": {
+      "character_name": "Bruce Kemp",
+      "corporation_name": "x13",
+      "alliance_name": "Train Wreck.",
+      "ship_type_name": "Thanatos"
+    }
+  },
+  {
+    "killmail_id": 140723214,
+    "killmail_hash": "95c8508548b873f45a9a3681c8ce1ae62c01be2e",
+    "kill_time": "2026-12-24T04:26:08Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30002693,
+    "solar_system_name": "Egghelende",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 2122959477,
+      "character_name": "Always Haulin",
+      "corporation_id": 98800002,
+      "corporation_name": "2010 Barcelona Red Metallic Toyota Prius hybrid",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140723214/",
+    "total_value": 1679029271.09,
+    "final_attacker": {
+      "character_name": "YoungErebussy2",
+      "corporation_name": "Kurupt.",
+      "alliance_name": "Sedition.",
+      "ship_type_name": "Ragnarok"
+    }
+  },
+  {
     "killmail_id": 140715955,
     "killmail_hash": "1a44f9b0a5649d1d75c746e0ac6ea36625a287fd",
     "kill_time": "2026-12-23T19:07:57Z",
@@ -1167,58 +1219,6 @@
       "corporation_name": "Harmonist",
       "alliance_name": "Parallaxis Alliance",
       "ship_type_name": "Panther"
-    }
-  },
-  {
-    "killmail_id": 140587850,
-    "killmail_hash": "52e043067075729d7d5929bd65d2be08c5ba1106",
-    "kill_time": "2026-12-17T07:50:17Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000139,
-    "solar_system_name": "Urlen",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2113342359,
-      "character_name": "Professor Bootywooty",
-      "corporation_id": 98850705,
-      "corporation_name": "Chubby Logistics",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140587850/",
-    "total_value": 6396143924.09,
-    "final_attacker": {
-      "character_name": "zLegion D",
-      "corporation_name": "L.E.G.I.O.N",
-      "alliance_name": null,
-      "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140586164,
-    "killmail_hash": "6c39c44f0dafc520e69510f2a45c794262332352",
-    "kill_time": "2026-12-17T03:52:49Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30004710,
-    "solar_system_name": "1DH-SX",
-    "region_name": "Delve",
-    "victim": {
-      "character_id": 2114227084,
-      "character_name": "godlike62 Geng",
-      "corporation_id": 98736270,
-      "corporation_name": "BTCSI",
-      "alliance_id": 99014783,
-      "alliance_name": "Wings Freedom."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140586164/",
-    "total_value": 3013835501.89,
-    "final_attacker": {
-      "character_name": "Chosen One Erkkinen",
-      "corporation_name": "Dawn Patrolers",
-      "alliance_name": "Seker Matar",
-      "ship_type_name": "Widow"
     }
   }
 ]
