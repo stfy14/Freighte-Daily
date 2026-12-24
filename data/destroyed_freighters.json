@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140732144,
+    "killmail_hash": "fa7dd1dad9407ed513a94b37d3937b76096954d2",
+    "kill_time": "2026-12-24T17:47:52Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2118839589,
+      "character_name": "pauldebord",
+      "corporation_id": 98761646,
+      "corporation_name": "titan miners group",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140732144/",
+    "total_value": 2101461804.58,
+    "final_attacker": {
+      "character_name": "Barotto XIII",
+      "corporation_name": "Th3 D3vil's Tears",
+      "alliance_name": "COASTAL BROTHERHOOD",
+      "ship_type_name": "Dominix"
+    }
+  },
+  {
+    "killmail_id": 140732123,
+    "killmail_hash": "f4aff95c40603f1f9a5a9d86648d698bd05fcdad",
+    "kill_time": "2026-12-24T17:45:20Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30003070,
+    "solar_system_name": "Sosala",
+    "region_name": "The Bleak Lands",
+    "victim": {
+      "character_id": 2124746066,
+      "character_name": "Georgia Phantom",
+      "corporation_id": 98845417,
+      "corporation_name": "Dynamis Corp",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140732123/",
+    "total_value": 1417614648.93,
+    "final_attacker": {
+      "character_name": "Kiki Of Merri",
+      "corporation_name": "Spaghetti Militia",
+      "alliance_name": "Spaghetti N' Meatballs",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140725001,
     "killmail_hash": "1e0d59e0ef19df8c7cc653cee8b136eb081b7001",
     "kill_time": "2026-12-24T07:40:32Z",
@@ -1167,58 +1219,6 @@
       "corporation_name": "Damned Frogs Neighbours",
       "alliance_name": "Death Legion of Capybaras",
       "ship_type_name": "Drekavac"
-    }
-  },
-  {
-    "killmail_id": 140594904,
-    "killmail_hash": "327d46a02510c936e76f1553261bedf8161efbcb",
-    "kill_time": "2026-12-17T18:12:21Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 31001752,
-    "solar_system_name": "J225133",
-    "region_name": "D-R00021",
-    "victim": {
-      "character_id": 2124589228,
-      "character_name": "Iselen Otsada",
-      "corporation_id": 98840373,
-      "corporation_name": "Free Mans of Vakra",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140594904/",
-    "total_value": 1399232269.6,
-    "final_attacker": {
-      "character_name": "Nightzwatch",
-      "corporation_name": "Damned Frogs Neighbours",
-      "alliance_name": "Death Legion of Capybaras",
-      "ship_type_name": "Drekavac"
-    }
-  },
-  {
-    "killmail_id": 140593292,
-    "killmail_hash": "6b9b7ec8b3fdb5f9a01ca8fa2f6c9487d52dd5a3",
-    "kill_time": "2026-12-17T16:06:09Z",
-    "ship_type_id": 34328,
-    "ship_type_name": "Bowhead",
-    "solar_system_id": 30002389,
-    "solar_system_name": "Atlar",
-    "region_name": "Molden Heath",
-    "victim": {
-      "character_id": 2124153132,
-      "character_name": "Kida Agakashi",
-      "corporation_id": 98048476,
-      "corporation_name": "Dawn Industries",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140593292/",
-    "total_value": 1759366810.89,
-    "final_attacker": {
-      "character_name": "Dwark",
-      "corporation_name": "Harmonist",
-      "alliance_name": "Parallaxis Alliance",
-      "ship_type_name": "Panther"
     }
   }
 ]
