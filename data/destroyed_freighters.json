@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140739937,
+    "killmail_hash": "b09a3cc772bf9def6c9aa2bee7acdebd3ca2b7f1",
+    "kill_time": "2026-12-25T06:25:00Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30002904,
+    "solar_system_name": "VFK-IV",
+    "region_name": "Deklein",
+    "victim": {
+      "character_id": 2121916490,
+      "character_name": "JulyI",
+      "corporation_id": 98808817,
+      "corporation_name": "Knight of Zero Ultra",
+      "alliance_id": 498125261,
+      "alliance_name": "Test Alliance Please Ignore"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140739937/",
+    "total_value": 6965048383.04,
+    "final_attacker": {
+      "character_name": "I Boost",
+      "corporation_name": "Aegis Victorium",
+      "alliance_name": "The Initiative.",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140739305,
+    "killmail_hash": "49c64cc285bf2a17f2106f6a05d4e428864bfbaa",
+    "kill_time": "2026-12-25T05:19:44Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30002387,
+    "solar_system_name": "Bosena",
+    "region_name": "Molden Heath",
+    "victim": {
+      "character_id": 95753034,
+      "character_name": "Mi Chekster1",
+      "corporation_id": 1000169,
+      "corporation_name": "Center for Advanced Studies",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140739305/",
+    "total_value": 8041056487.04,
+    "final_attacker": {
+      "character_name": "Pom Sumad",
+      "corporation_name": "Planetary Mining Industries",
+      "alliance_name": "Brute Force Solutions",
+      "ship_type_name": "Bane"
+    }
+  },
+  {
     "killmail_id": 140735886,
     "killmail_hash": "439d73f01eb8e9f1300db6b3b9d4f087542edf57",
     "kill_time": "2026-12-24T22:33:56Z",
@@ -1115,84 +1167,6 @@
       "corporation_name": "Emergency Temporal Shift.",
       "alliance_name": "Gimme Da Loot",
       "ship_type_name": "Hound"
-    }
-  },
-  {
-    "killmail_id": 140604227,
-    "killmail_hash": "ea7162c2a456959d5f71774490b2bfab13408cf9",
-    "kill_time": "2026-12-18T06:54:14Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30002768,
-    "solar_system_name": "Uedama",
-    "region_name": "The Citadel",
-    "victim": {
-      "character_id": 2117429955,
-      "character_name": "Durin Logan",
-      "corporation_id": 98825034,
-      "corporation_name": "Congregation Hold",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140604227/",
-    "total_value": 5456137648.3,
-    "final_attacker": {
-      "character_name": "Indigo'Crayon",
-      "corporation_name": "Box of Colors",
-      "alliance_name": "The Conference",
-      "ship_type_name": "Catalyst"
-    }
-  },
-  {
-    "killmail_id": 140602013,
-    "killmail_hash": "d289b6c7d13dbd700760d723b1bb13aefd6cc52a",
-    "kill_time": "2026-12-18T02:46:04Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000179,
-    "solar_system_name": "Silen",
-    "region_name": "The Forge",
-    "victim": {
-      "character_id": 2124097350,
-      "character_name": "Caldari Citizen 2124097350",
-      "corporation_id": 98816967,
-      "corporation_name": "LegendSeekers",
-      "alliance_id": 99010709,
-      "alliance_name": "New Miner's Union"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140602013/",
-    "total_value": 2461973178.38,
-    "final_attacker": {
-      "character_name": "gankatron2",
-      "corporation_name": "School of Applied Knowledge",
-      "alliance_name": null,
-      "ship_type_name": "Catalyst"
-    }
-  },
-  {
-    "killmail_id": 140601571,
-    "killmail_hash": "06836f7610fbf34d46509e4a62ce482b617398d3",
-    "kill_time": "2026-12-18T02:08:09Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 30003471,
-    "solar_system_name": "Konora",
-    "region_name": "Metropolis",
-    "victim": {
-      "character_id": 990174566,
-      "character_name": "Kozan Tanko",
-      "corporation_id": 1000169,
-      "corporation_name": "Center for Advanced Studies",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140601571/",
-    "total_value": 2012107812.29,
-    "final_attacker": {
-      "character_name": "GeassCC",
-      "corporation_name": "Nekogame",
-      "alliance_name": "COASTAL BROTHERHOOD",
-      "ship_type_name": "Leshak"
     }
   }
 ]
