@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140735886,
+    "killmail_hash": "439d73f01eb8e9f1300db6b3b9d4f087542edf57",
+    "kill_time": "2026-12-24T22:33:56Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30002765,
+    "solar_system_name": "Sivala",
+    "region_name": "The Citadel",
+    "victim": {
+      "character_id": 426641860,
+      "character_name": "Pojo",
+      "corporation_id": 517286782,
+      "corporation_name": "The Lame Ducks",
+      "alliance_id": 99014770,
+      "alliance_name": "Cleyd Free Trade Alliance"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140735886/",
+    "total_value": 12442424261.04,
+    "final_attacker": {
+      "character_name": "Ch4rli3",
+      "corporation_name": "R.E.M.N.A.N.T.S",
+      "alliance_name": null,
+      "ship_type_name": "Cenotaph"
+    }
+  },
+  {
     "killmail_id": 140732144,
     "killmail_hash": "fa7dd1dad9407ed513a94b37d3937b76096954d2",
     "kill_time": "2026-12-24T17:47:52Z",
@@ -1167,58 +1193,6 @@
       "corporation_name": "Nekogame",
       "alliance_name": "COASTAL BROTHERHOOD",
       "ship_type_name": "Leshak"
-    }
-  },
-  {
-    "killmail_id": 140598099,
-    "killmail_hash": "c3293b7998e07561108105733aff1852c74ed312",
-    "kill_time": "2026-12-17T21:08:56Z",
-    "ship_type_id": 81040,
-    "ship_type_name": "Avalanche",
-    "solar_system_id": 30005196,
-    "solar_system_name": "Ahbazon",
-    "region_name": "Genesis",
-    "victim": {
-      "character_id": 2124097487,
-      "character_name": "Prince Shango",
-      "corporation_id": 98849825,
-      "corporation_name": "Umbra Industries",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140598099/",
-    "total_value": 1686864038.75,
-    "final_attacker": {
-      "character_name": "hate2088",
-      "corporation_name": "Sensible People",
-      "alliance_name": "Sigma Grindset",
-      "ship_type_name": "Tornado"
-    }
-  },
-  {
-    "killmail_id": 140595394,
-    "killmail_hash": "55645902c140ea5c6799be1eb1b55aba835035c1",
-    "kill_time": "2026-12-17T18:41:35Z",
-    "ship_type_id": 20183,
-    "ship_type_name": "Providence",
-    "solar_system_id": 31001752,
-    "solar_system_name": "J225133",
-    "region_name": "D-R00021",
-    "victim": {
-      "character_id": 612641670,
-      "character_name": "Trezka",
-      "corporation_id": 98747618,
-      "corporation_name": "ATRAX.",
-      "alliance_id": 99015343,
-      "alliance_name": "Dread and Buried"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140595394/",
-    "total_value": 1462641960.95,
-    "final_attacker": {
-      "character_name": "Weeta Tivianne",
-      "corporation_name": "Damned Frogs Neighbours",
-      "alliance_name": "Death Legion of Capybaras",
-      "ship_type_name": "Drekavac"
     }
   }
 ]
