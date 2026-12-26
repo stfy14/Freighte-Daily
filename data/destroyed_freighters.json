@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140764917,
+    "killmail_hash": "256038967d7badfd2cff4170c9aa3d25928e871c",
+    "kill_time": "2026-12-26T16:34:34Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2123538583,
+      "character_name": "Poocysay",
+      "corporation_id": 98808017,
+      "corporation_name": "Corporation Voidkind",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140764917/",
+    "total_value": 1735227685.12,
+    "final_attacker": {
+      "character_name": "CATYPH",
+      "corporation_name": "Russian SOBR",
+      "alliance_name": null,
+      "ship_type_name": "Cenotaph"
+    }
+  },
+  {
     "killmail_id": 140762386,
     "killmail_hash": "17d9fbfa6fab502621a291f8930acc452e2d7b92",
     "kill_time": "2026-12-26T14:07:59Z",
@@ -1193,32 +1219,6 @@
       "corporation_name": "ANGELGARD.",
       "alliance_name": "The Initiative.",
       "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140637362,
-    "killmail_hash": "a15403f73b49eded5a9725198cc5736b86b2e1e3",
-    "kill_time": "2026-12-19T19:53:52Z",
-    "ship_type_id": 20187,
-    "ship_type_name": "Obelisk",
-    "solar_system_id": 31001976,
-    "solar_system_name": "J103453",
-    "region_name": "E-R00025",
-    "victim": {
-      "character_id": 96630153,
-      "character_name": "Lone Wanger",
-      "corporation_id": 98504902,
-      "corporation_name": "Shadow Flight",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140637362/",
-    "total_value": 1549094833.43,
-    "final_attacker": {
-      "character_name": "Fashion c",
-      "corporation_name": "Proudly Snoring",
-      "alliance_name": "Ministry of Inappropriate Footwork",
-      "ship_type_name": "Drekavac"
     }
   }
 ]
