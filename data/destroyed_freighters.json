@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140755255,
+    "killmail_hash": "d55b9ef8ca736c4254b775c45156d6d4608fc510",
+    "kill_time": "2026-12-26T04:14:17Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30000212,
+    "solar_system_name": "NCGR-Q",
+    "region_name": "Vale of the Silent",
+    "victim": {
+      "character_id": 2123450534,
+      "character_name": "Daquan Money-Money Mooney",
+      "corporation_id": 98808697,
+      "corporation_name": "Void Engine.",
+      "alliance_id": 1900696668,
+      "alliance_name": "The Initiative."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140755255/",
+    "total_value": 6051048178.48,
+    "final_attacker": {
+      "character_name": "vipxiaobei",
+      "corporation_name": "Chi Gua",
+      "alliance_name": "Fraternity.",
+      "ship_type_name": "Caracal Navy Issue"
+    }
+  },
+  {
+    "killmail_id": 140754585,
+    "killmail_hash": "d3af6ece6b84455b049989c86fe4f4b378f02f4d",
+    "kill_time": "2026-12-26T03:09:38Z",
+    "ship_type_id": 28850,
+    "ship_type_name": "Ark",
+    "solar_system_id": 30003681,
+    "solar_system_name": "DO6H-Q",
+    "region_name": "Fade",
+    "victim": {
+      "character_id": 91426574,
+      "character_name": "Poker Face Pervy",
+      "corporation_id": 98593174,
+      "corporation_name": "Pyke Syndicate",
+      "alliance_id": 1042504553,
+      "alliance_name": "Solyaris Chtonium"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140754585/",
+    "total_value": 6439226189.29,
+    "final_attacker": {
+      "character_name": "BeeJay Rebel",
+      "corporation_name": "Star Frontiers",
+      "alliance_name": "Brotherhood of Spacers",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
+    "killmail_id": 140753094,
+    "killmail_hash": "dcd170fb71b283537181caefd7a81a8038527717",
+    "kill_time": "2026-12-26T01:07:07Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30002768,
+    "solar_system_name": "Uedama",
+    "region_name": "The Citadel",
+    "victim": {
+      "character_id": 2121669729,
+      "character_name": "Mechanicus Franz",
+      "corporation_id": 98812336,
+      "corporation_name": "Templarii Machinae Omniscientis",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140753094/",
+    "total_value": 33999731758.87,
+    "final_attacker": {
+      "character_name": "Bob Painter",
+      "corporation_name": "KarmaFleet",
+      "alliance_name": "Goonswarm Federation",
+      "ship_type_name": "Caracal"
+    }
+  },
+  {
     "killmail_id": 140748699,
     "killmail_hash": "d7996440097c66caa2800382baf4faffbacd8d2f",
     "kill_time": "2026-12-25T19:59:01Z",
