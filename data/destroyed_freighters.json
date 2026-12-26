@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140771681,
+    "killmail_hash": "219b79af071a0964f7d54576f7e636c48958c605",
+    "kill_time": "2026-12-26T22:30:22Z",
+    "ship_type_id": 28848,
+    "ship_type_name": "Anshar",
+    "solar_system_id": 30002647,
+    "solar_system_name": "Ignoitton",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 91013801,
+      "character_name": "Winimatar",
+      "corporation_id": 98520441,
+      "corporation_name": "Blagging Lucidity",
+      "alliance_id": 99014524,
+      "alliance_name": "Silhouettes."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140771681/",
+    "total_value": 6839228375.91,
+    "final_attacker": {
+      "character_name": "K Vicemen",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Panther"
+    }
+  },
+  {
+    "killmail_id": 140770639,
+    "killmail_hash": "ecd42ef9576d23d7fe903a49233532982e3d4305",
+    "kill_time": "2026-12-26T21:29:03Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30000145,
+    "solar_system_name": "New Caldari",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 2116923661,
+      "character_name": "zeroheart alone",
+      "corporation_id": 98693882,
+      "corporation_name": "Chemical Clansmen",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140770639/",
+    "total_value": 1423406790.8,
+    "final_attacker": {
+      "character_name": "H3ndrix",
+      "corporation_name": "Commonwealth Mercenaries",
+      "alliance_name": "BLACKFLAG.",
+      "ship_type_name": "Vigilant"
+    }
+  },
+  {
     "killmail_id": 140764917,
     "killmail_hash": "256038967d7badfd2cff4170c9aa3d25928e871c",
     "kill_time": "2026-12-26T16:34:34Z",
@@ -1193,32 +1245,6 @@
       "corporation_name": "SoT",
       "alliance_name": "DarkSide.",
       "ship_type_name": "Machariel"
-    }
-  },
-  {
-    "killmail_id": 140641483,
-    "killmail_hash": "d9d69f16fd1eefca15fa3edcd427e5783270b39c",
-    "kill_time": "2026-12-19T22:55:01Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30000240,
-    "solar_system_name": "4-HWWF",
-    "region_name": "Vale of the Silent",
-    "victim": {
-      "character_id": 2115368539,
-      "character_name": "Ate Kebab forLunch",
-      "corporation_id": 98820218,
-      "corporation_name": "Marketbaiters",
-      "alliance_id": 99005830,
-      "alliance_name": "Memento Moriendo"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140641483/",
-    "total_value": 1701027733.08,
-    "final_attacker": {
-      "character_name": "FireAnt 2020",
-      "corporation_name": "ANGELGARD.",
-      "alliance_name": "The Initiative.",
-      "ship_type_name": "Redeemer"
     }
   }
 ]
