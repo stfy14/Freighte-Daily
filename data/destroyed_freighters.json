@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140791221,
+    "killmail_hash": "6744c2a688fd8f38daff5d5fed14f904b2d3cee6",
+    "kill_time": "2026-12-27T19:31:56Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30001446,
+    "solar_system_name": "Otsasai",
+    "region_name": "Lonetrek",
+    "victim": {
+      "character_id": 92918348,
+      "character_name": "AMG Tawate",
+      "corporation_id": 98055531,
+      "corporation_name": "Epidemic.",
+      "alliance_id": 99003581,
+      "alliance_name": "Fraternity."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140791221/",
+    "total_value": 1708252286.11,
+    "final_attacker": {
+      "character_name": "Dankguy",
+      "corporation_name": "Lowlife.",
+      "alliance_name": "Snuffed Out",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140791193,
+    "killmail_hash": "2071d7f041c6e6cfbf0bf431741060c5fce5edb0",
+    "kill_time": "2026-12-27T19:30:34Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30004756,
+    "solar_system_name": "0-HDC8",
+    "region_name": "Delve",
+    "victim": {
+      "character_id": 649185571,
+      "character_name": "Rogger Wilco",
+      "corporation_id": 1159351502,
+      "corporation_name": "Black Lagoon Co",
+      "alliance_id": 99012410,
+      "alliance_name": "DECOY"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140791193/",
+    "total_value": 2194576707.2,
+    "final_attacker": {
+      "character_name": "Mutlu Palutli",
+      "corporation_name": "Burning-Technologies",
+      "alliance_name": "Wings Freedom.",
+      "ship_type_name": "Stabber Fleet Issue"
+    }
+  },
+  {
     "killmail_id": 140780446,
     "killmail_hash": "6a50b5e43fd8cd065e3830536cfb718541de6d98",
     "kill_time": "2026-12-27T09:31:47Z",
