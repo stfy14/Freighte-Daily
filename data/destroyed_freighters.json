@@ -1,5 +1,83 @@
 [
   {
+    "killmail_id": 140777391,
+    "killmail_hash": "308c9e5cf37b72849f2f0c78003decd3880d3b59",
+    "kill_time": "2026-12-27T05:05:22Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30003525,
+    "solar_system_name": "Bagodan",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2123979173,
+      "character_name": "Jackson T Willabert",
+      "corporation_id": 98817362,
+      "corporation_name": "Deplorable Intentions.",
+      "alliance_id": 99012239,
+      "alliance_name": "Desolate."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140777391/",
+    "total_value": 5488963814.81,
+    "final_attacker": {
+      "character_name": "velo styrke 4",
+      "corporation_name": "step on me",
+      "alliance_name": null,
+      "ship_type_name": "Catalyst"
+    }
+  },
+  {
+    "killmail_id": 140776419,
+    "killmail_hash": "49588a1b8660ae9e48a6402de0ca86ae4916a23b",
+    "kill_time": "2026-12-27T04:03:50Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30003525,
+    "solar_system_name": "Bagodan",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2123921802,
+      "character_name": "Ronald McDonald's",
+      "corporation_id": 98666585,
+      "corporation_name": "Jumping Jews of Jerusalem",
+      "alliance_id": 99012162,
+      "alliance_name": "The Chicken Coop"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140776419/",
+    "total_value": 7086675659.06,
+    "final_attacker": {
+      "character_name": "ArnieLinson Attorney AtLaw",
+      "corporation_name": "step on me",
+      "alliance_name": null,
+      "ship_type_name": "Talos"
+    }
+  },
+  {
+    "killmail_id": 140774498,
+    "killmail_hash": "c31f46b4a4c193c29976f90ed492520bc456d34f",
+    "kill_time": "2026-12-27T01:56:00Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30000240,
+    "solar_system_name": "4-HWWF",
+    "region_name": "Vale of the Silent",
+    "victim": {
+      "character_id": 679551166,
+      "character_name": "Tymeus",
+      "corporation_id": 98641682,
+      "corporation_name": "Into Oblivion.",
+      "alliance_id": 99003581,
+      "alliance_name": "Fraternity."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140774498/",
+    "total_value": 1612829563.05,
+    "final_attacker": {
+      "character_name": "Arriada",
+      "corporation_name": "Veil of Sin",
+      "alliance_name": null,
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140771681,
     "killmail_hash": "219b79af071a0964f7d54576f7e636c48958c605",
     "kill_time": "2026-12-26T22:30:22Z",
