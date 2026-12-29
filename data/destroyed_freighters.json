@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140817024,
+    "killmail_hash": "cd05cf0309e56458de0c493f3d56d4d73e3353ab",
+    "kill_time": "2026-12-29T02:05:00Z",
+    "ship_type_id": 20189,
+    "ship_type_name": "Fenrir",
+    "solar_system_id": 30002059,
+    "solar_system_name": "Auner",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 1562849743,
+      "character_name": "Cadmus Kerak",
+      "corporation_id": 98822344,
+      "corporation_name": "Newbro Industries",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140817024/",
+    "total_value": 1387157725.63,
+    "final_attacker": {
+      "character_name": "Cainun",
+      "corporation_name": "The Terrifying League Of Dog Fort",
+      "alliance_name": "Deepwater Hooligans",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140815371,
+    "killmail_hash": "582b68c18dacb019fc2abc8e544c89c3b618d83f",
+    "kill_time": "2026-12-28T23:50:26Z",
+    "ship_type_id": 20187,
+    "ship_type_name": "Obelisk",
+    "solar_system_id": 30000153,
+    "solar_system_name": "Poinen",
+    "region_name": "The Forge",
+    "victim": {
+      "character_id": 2113625382,
+      "character_name": "harold's girl",
+      "corporation_id": 1000165,
+      "corporation_name": "Hedion University",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140815371/",
+    "total_value": 5979062260.87,
+    "final_attacker": {
+      "character_name": "Little Miss Greedy",
+      "corporation_name": "Midget Mafia Contract Crew",
+      "alliance_name": "Novus Ordo.",
+      "ship_type_name": "Talos"
+    }
+  },
+  {
     "killmail_id": 140806310,
     "killmail_hash": "bab81ca012025ac6510d257ee5594f32cd324b64",
     "kill_time": "2026-12-28T15:00:03Z",
@@ -1297,84 +1349,6 @@
       "corporation_name": "back in the USSR",
       "alliance_name": null,
       "ship_type_name": "Stabber"
-    }
-  },
-  {
-    "killmail_id": 140684012,
-    "killmail_hash": "e67c201cb266a0de4f07048dc135d6247089a81a",
-    "kill_time": "2026-12-21T21:56:27Z",
-    "ship_type_id": 20189,
-    "ship_type_name": "Fenrir",
-    "solar_system_id": 30002226,
-    "solar_system_name": "Thebeka",
-    "region_name": "Domain",
-    "victim": {
-      "character_id": 2120186891,
-      "character_name": "Pixll",
-      "corporation_id": 98840628,
-      "corporation_name": "Besorgte Buerger",
-      "alliance_id": 99014640,
-      "alliance_name": "Kador Consortium"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140684012/",
-    "total_value": 1671749134.03,
-    "final_attacker": {
-      "character_name": "PurgerAdrenaline",
-      "corporation_name": "Brazilian Templars",
-      "alliance_name": "BLACKFLAG.",
-      "ship_type_name": "Khizriel"
-    }
-  },
-  {
-    "killmail_id": 140683757,
-    "killmail_hash": "603844b51a251ae154df51066ad2e65aca9a61aa",
-    "kill_time": "2026-12-21T21:41:03Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002645,
-    "solar_system_name": "Carrou",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 95255794,
-      "character_name": "Amadina Finch",
-      "corporation_id": 98796309,
-      "corporation_name": "Skuf-Cargo",
-      "alliance_id": 99012019,
-      "alliance_name": "Can i bring my Drake..."
-    },
-    "zkb_url": "https://zkillboard.com/kill/140683757/",
-    "total_value": 25746793270.49,
-    "final_attacker": {
-      "character_name": "Herbiderpi",
-      "corporation_name": "Lowlife.",
-      "alliance_name": "Snuffed Out",
-      "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140682546,
-    "killmail_hash": "b8f200c54f94e7689a49c28866c836a12e25e5e9",
-    "kill_time": "2026-12-21T20:17:52Z",
-    "ship_type_id": 20185,
-    "ship_type_name": "Charon",
-    "solar_system_id": 30001398,
-    "solar_system_name": "Aunenen",
-    "region_name": "Lonetrek",
-    "victim": {
-      "character_id": 2124726530,
-      "character_name": "Nikiri Tokila",
-      "corporation_id": 98661499,
-      "corporation_name": "Bora-Horza Gorbuchul Corporation",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140682546/",
-    "total_value": 1352314533.86,
-    "final_attacker": {
-      "character_name": "Bluemelon",
-      "corporation_name": "Lowlife.",
-      "alliance_name": "Snuffed Out",
-      "ship_type_name": "Marshal"
     }
   }
 ]
