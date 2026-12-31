@@ -1,5 +1,109 @@
 [
   {
+    "killmail_id": 140859440,
+    "killmail_hash": "91140197a7813401d63e8e53a96b27bad5423f94",
+    "kill_time": "2026-12-31T12:31:39Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003467,
+    "solar_system_name": "Frulegur",
+    "region_name": "Metropolis",
+    "victim": {
+      "character_id": 2118074808,
+      "character_name": "Terona Hale",
+      "corporation_id": 98050652,
+      "corporation_name": "Perpetuum Industries",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140859440/",
+    "total_value": 1518662853.34,
+    "final_attacker": {
+      "character_name": "Wild Valenok",
+      "corporation_name": "10 Potatoes",
+      "alliance_name": "Project Potato",
+      "ship_type_name": "Leshak"
+    }
+  },
+  {
+    "killmail_id": 140856441,
+    "killmail_hash": "9f11d865da79c8174fe9a12ddfe3ac3d37c0a9f6",
+    "kill_time": "2026-12-31T06:33:20Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003563,
+    "solar_system_name": "Misaba",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2124950693,
+      "character_name": "Ailou Auscent Dare",
+      "corporation_id": 1000169,
+      "corporation_name": "Center for Advanced Studies",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140856441/",
+    "total_value": 2247396262.61,
+    "final_attacker": {
+      "character_name": "Nao San",
+      "corporation_name": "Nash Equilibrium Fair Industrial Enterprise",
+      "alliance_name": "Domain Research and Mining Inst.",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140856431,
+    "killmail_hash": "a1d93d46098108aff064e4584259a51c3cf5a595",
+    "kill_time": "2026-12-31T06:32:45Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30003563,
+    "solar_system_name": "Misaba",
+    "region_name": "Domain",
+    "victim": {
+      "character_id": 2123659219,
+      "character_name": "inekelyn",
+      "corporation_id": 98735707,
+      "corporation_name": "Rockwall Mining Industries Inc.",
+      "alliance_id": 99013823,
+      "alliance_name": "Cat Scratch Fevers"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140856431/",
+    "total_value": 1429831439.42,
+    "final_attacker": {
+      "character_name": "Meru Tea",
+      "corporation_name": "Outlaw By Association",
+      "alliance_name": "Domain Research and Mining Inst. Logistics",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
+    "killmail_id": 140856314,
+    "killmail_hash": "fb6168034b250f1025fed096c8fa3bd586630169",
+    "kill_time": "2026-12-31T06:20:24Z",
+    "ship_type_id": 28846,
+    "ship_type_name": "Nomad",
+    "solar_system_id": 30005020,
+    "solar_system_name": "Seyllin",
+    "region_name": "Essence",
+    "victim": {
+      "character_id": 2121580406,
+      "character_name": "Zythe0",
+      "corporation_id": 98785450,
+      "corporation_name": "Why Are You Looking Here",
+      "alliance_id": 99015434,
+      "alliance_name": "Obviously Cloaked"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140856314/",
+    "total_value": 13479405942.71,
+    "final_attacker": {
+      "character_name": "Nova Diggem",
+      "corporation_name": "Environmental Hazard.",
+      "alliance_name": "Sedition.",
+      "ship_type_name": "Redeemer"
+    }
+  },
+  {
     "killmail_id": 140851756,
     "killmail_hash": "b3ad17fae2474e74410eb6ccce250599e97661cd",
     "kill_time": "2026-12-30T23:01:50Z",
@@ -23,6 +127,32 @@
       "corporation_name": "Shore Leave Inc.",
       "alliance_name": "Brave Collective",
       "ship_type_name": "Widow"
+    }
+  },
+  {
+    "killmail_id": 140849071,
+    "killmail_hash": "577ac877c522aa8c3df2b94533d93327cbb41a89",
+    "kill_time": "2026-12-30T20:11:24Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 30002682,
+    "solar_system_name": "Colelie",
+    "region_name": "Sinq Laison",
+    "victim": {
+      "character_id": 96808664,
+      "character_name": "Lukatrix Tivianne",
+      "corporation_id": 98778105,
+      "corporation_name": "Galactic Industries SA",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140849071/",
+    "total_value": 3723264074.03,
+    "final_attacker": {
+      "character_name": "Grey'Crayon",
+      "corporation_name": "Box of Colors",
+      "alliance_name": "The Conference",
+      "ship_type_name": "Catalyst"
     }
   },
   {
@@ -1063,32 +1193,6 @@
       "corporation_name": "Spaghetti Militia",
       "alliance_name": "Spaghetti N' Meatballs",
       "ship_type_name": "Redeemer"
-    }
-  },
-  {
-    "killmail_id": 140725001,
-    "killmail_hash": "1e0d59e0ef19df8c7cc653cee8b136eb081b7001",
-    "kill_time": "2026-12-24T07:40:32Z",
-    "ship_type_id": 28844,
-    "ship_type_name": "Rhea",
-    "solar_system_id": 30002723,
-    "solar_system_name": "Otou",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 94949552,
-      "character_name": "Elise Ekilsdotter",
-      "corporation_id": 384667640,
-      "corporation_name": "Black Frog Logistics",
-      "alliance_id": 1496500070,
-      "alliance_name": "Red-Frog"
-    },
-    "zkb_url": "https://zkillboard.com/kill/140725001/",
-    "total_value": 9293618641.78,
-    "final_attacker": {
-      "character_name": "Bruce Kemp",
-      "corporation_name": "x13",
-      "alliance_name": "Train Wreck.",
-      "ship_type_name": "Thanatos"
     }
   }
 ]
