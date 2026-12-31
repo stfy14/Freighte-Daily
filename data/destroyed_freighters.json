@@ -1,5 +1,31 @@
 [
   {
+    "killmail_id": 140851756,
+    "killmail_hash": "b3ad17fae2474e74410eb6ccce250599e97661cd",
+    "kill_time": "2026-12-30T23:01:50Z",
+    "ship_type_id": 20183,
+    "ship_type_name": "Providence",
+    "solar_system_id": 30004807,
+    "solar_system_name": "UALX-3",
+    "region_name": "Tenerifis",
+    "victim": {
+      "character_id": 2117736004,
+      "character_name": "Zeckx",
+      "corporation_id": 1000166,
+      "corporation_name": "Imperial Academy",
+      "alliance_id": null,
+      "alliance_name": null
+    },
+    "zkb_url": "https://zkillboard.com/kill/140851756/",
+    "total_value": 44772922995.97,
+    "final_attacker": {
+      "character_name": "Breven Reaper",
+      "corporation_name": "Shore Leave Inc.",
+      "alliance_name": "Brave Collective",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
     "killmail_id": 140837285,
     "killmail_hash": "ad75f938a0fad81b55a79b171a8d2620430338f4",
     "kill_time": "2026-12-30T03:46:54Z",
@@ -1063,32 +1089,6 @@
       "corporation_name": "x13",
       "alliance_name": "Train Wreck.",
       "ship_type_name": "Thanatos"
-    }
-  },
-  {
-    "killmail_id": 140723214,
-    "killmail_hash": "95c8508548b873f45a9a3681c8ce1ae62c01be2e",
-    "kill_time": "2026-12-24T04:26:08Z",
-    "ship_type_id": 20183,
-    "ship_type_name": "Providence",
-    "solar_system_id": 30002693,
-    "solar_system_name": "Egghelende",
-    "region_name": "Sinq Laison",
-    "victim": {
-      "character_id": 2122959477,
-      "character_name": "Always Haulin",
-      "corporation_id": 98800002,
-      "corporation_name": "2010 Barcelona Red Metallic Toyota Prius hybrid",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140723214/",
-    "total_value": 1679029271.09,
-    "final_attacker": {
-      "character_name": "YoungErebussy2",
-      "corporation_name": "Kurupt.",
-      "alliance_name": "Sedition.",
-      "ship_type_name": "Ragnarok"
     }
   }
 ]
