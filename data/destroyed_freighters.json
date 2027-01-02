@@ -1,5 +1,57 @@
 [
   {
+    "killmail_id": 140899224,
+    "killmail_hash": "126c630f7c87399179d1d395ae01d5d5b358c21d",
+    "kill_time": "2027-01-02T12:44:41Z",
+    "ship_type_id": 81040,
+    "ship_type_name": "Avalanche",
+    "solar_system_id": 30000863,
+    "solar_system_name": "C2X-M5",
+    "region_name": "Tribute",
+    "victim": {
+      "character_id": 2119465132,
+      "character_name": "Greed F1",
+      "corporation_id": 98599770,
+      "corporation_name": "Fraternity Building Management",
+      "alliance_id": 99003581,
+      "alliance_name": "Fraternity."
+    },
+    "zkb_url": "https://zkillboard.com/kill/140899224/",
+    "total_value": 1816643735.42,
+    "final_attacker": {
+      "character_name": "Unstopable Deadman",
+      "corporation_name": "Baba Yagas",
+      "alliance_name": "The Initiative.",
+      "ship_type_name": "Widow"
+    }
+  },
+  {
+    "killmail_id": 140898403,
+    "killmail_hash": "849dbdd24a0016e9bfce7da04bf1d348e1ecc11c",
+    "kill_time": "2027-01-02T11:29:20Z",
+    "ship_type_id": 20185,
+    "ship_type_name": "Charon",
+    "solar_system_id": 31002501,
+    "solar_system_name": "J104617",
+    "region_name": "E-R00026",
+    "victim": {
+      "character_id": 94495798,
+      "character_name": "Sammy Whymes",
+      "corporation_id": 98139309,
+      "corporation_name": "Don't Wake a sleeping bear",
+      "alliance_id": 99007879,
+      "alliance_name": "TIME CRIT"
+    },
+    "zkb_url": "https://zkillboard.com/kill/140898403/",
+    "total_value": 1798943365.36,
+    "final_attacker": {
+      "character_name": "KoresH Man",
+      "corporation_name": "Wandering Dreams",
+      "alliance_name": null,
+      "ship_type_name": "Ferox Navy Issue"
+    }
+  },
+  {
     "killmail_id": 140892118,
     "killmail_hash": "6167ade5d5ccb3aa8d3049b7d3f48f741bbf0b93",
     "kill_time": "2027-01-02T02:08:30Z",
@@ -1193,32 +1245,6 @@
       "corporation_name": "Russian SOBR",
       "alliance_name": null,
       "ship_type_name": "Cenotaph"
-    }
-  },
-  {
-    "killmail_id": 140762386,
-    "killmail_hash": "17d9fbfa6fab502621a291f8930acc452e2d7b92",
-    "kill_time": "2026-12-26T14:07:59Z",
-    "ship_type_id": 28850,
-    "ship_type_name": "Ark",
-    "solar_system_id": 30005196,
-    "solar_system_name": "Ahbazon",
-    "region_name": "Genesis",
-    "victim": {
-      "character_id": 90133684,
-      "character_name": "XxdogsoldierxX",
-      "corporation_id": 98500828,
-      "corporation_name": "DogsoldierZ",
-      "alliance_id": null,
-      "alliance_name": null
-    },
-    "zkb_url": "https://zkillboard.com/kill/140762386/",
-    "total_value": 7413765718.47,
-    "final_attacker": {
-      "character_name": "Cypher Majestic",
-      "corporation_name": "Darkmoon Military Industrial Complex",
-      "alliance_name": "Goonswarm Federation",
-      "ship_type_name": "Oracle Navy Issue"
     }
   }
 ]
